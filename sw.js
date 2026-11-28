@@ -1,5 +1,5 @@
 // Cache version — update this string on every deploy to trigger auto-refresh
-const CACHE = 'aquameet-20261129-0111';
+const CACHE = 'aquameet-20261129-0113';
 
 // Only pre-cache static assets (icons, manifest). HTML is network-first.
 const STATIC = [
@@ -51,7 +51,7 @@ self.addEventListener('fetch', e => {
     caches.match(e.request).then(cached => {
       if (cached) return cached;
       return fetch(e.request).then(res => {
-        if (res.ok) { const clone = res.clone(); caches.open(CACHE).then(c => c.put(e.request, clone)); }
+        if (res.ok || res.type === 'opaque') { const clone = res.clone(); caches.open(CACHE).then(c => c.put(e.request, clone)); }
         return res;
       });
     })
