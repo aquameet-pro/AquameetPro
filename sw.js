@@ -1,5 +1,5 @@
 // Cache version — update this string on every deploy to trigger auto-refresh
-const CACHE = 'aquameet-20261129-0106';
+const CACHE = 'aquameet-20261129-0111';
 
 // Only pre-cache static assets (icons, manifest). HTML is network-first.
 const STATIC = [
@@ -28,6 +28,9 @@ self.addEventListener('message', e => {
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET') return;
   const url = new URL(e.request.url);
+  // Only this site's own files. Database / API answers (Supabase) and other hosts always go to the
+  // network: caching them by URL served stale data until the next deploy.
+  if (url.origin !== self.location.origin && !/(^|\.)(cdnjs\.cloudflare\.com|cdn\.jsdelivr\.net|unpkg\.com|fonts\.googleapis\.com|fonts\.gstatic\.com)$/.test(url.hostname)) return; // libraries from CDNs stay cached for offline use
 
   // Network-first for HTML pages — always get the freshest version
   if (url.pathname.endsWith('.html') || url.pathname.endsWith('/')) {
@@ -48,8 +51,7 @@ self.addEventListener('fetch', e => {
     caches.match(e.request).then(cached => {
       if (cached) return cached;
       return fetch(e.request).then(res => {
-        const clone = res.clone();
-        caches.open(CACHE).then(c => c.put(e.request, clone));
+        if (res.ok) { const clone = res.clone(); caches.open(CACHE).then(c => c.put(e.request, clone)); }
         return res;
       });
     })
