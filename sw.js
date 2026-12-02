@@ -1,5 +1,5 @@
 // Cache version — update this string on every deploy to trigger auto-refresh
-const CACHE = 'aquameet-20261129-0200';
+const CACHE = 'aquameet-20261202-2140';
 
 // Only pre-cache static assets (icons, manifest). HTML is network-first.
 const STATIC = [
