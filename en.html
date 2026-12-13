@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Swim Meet Software — Try the Demo | AquaMeet Pro</title>
+<meta name="description" content="Entries from coaches, heats seeded in one click, times from the lane judges' phones, official results and certificates right after the finish. Open the demo without signing up — a ready-made meet is already inside.">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="canonical" href="https://aquameet-pro.github.io/AquameetPro/en.html">
+<link rel="alternate" hreflang="uk" href="https://aquameet-pro.github.io/AquameetPro/">
+<link rel="alternate" hreflang="pl" href="https://aquameet-pro.github.io/AquameetPro/pl.html">
+<link rel="alternate" hreflang="en" href="https://aquameet-pro.github.io/AquameetPro/en.html">
+<link rel="alternate" hreflang="x-default" href="https://aquameet-pro.github.io/AquameetPro/en.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AquaMeet Pro">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://aquameet-pro.github.io/AquameetPro/en.html">
+<meta property="og:title" content="Swim Meet Software — Try the Demo | AquaMeet Pro">
+<meta property="og:description" content="Entries from coaches, heats seeded in one click, times from the lane judges' phones, official results and certificates right after the finish. Open the demo without signing up — a ready-made meet is already inside.">
+<meta property="og:image" content="https://aquameet-pro.github.io/AquameetPro/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="google-site-verification" content="UX8OvUZ-xvVcDId6zpOchtDuzf1GGXnFeQtBOsmysPw" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --deep:#04213a;      /* deep water */
+  --water:#0b7fc0;     /* water under the lights */
+  --tile:#a5e4f4;      /* pool tiles */
+  --foam:#f3fafd;      /* foam */
+  --rope:#ffd23f;      /* lane rope floats */
+  --flag:#e4483a;      /* the red 5 m at each wall */
+  --ink:#0a2a43;
+  --muted:#4d6b80;
+  --display:'Oswald','Arial Narrow',sans-serif;
+  --body:'Onest',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--foam);line-height:1.55;font-size:17px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rope);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* ── top ── */
+.top{background:var(--deep);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.logo{font-family:var(--display);font-size:1.5rem;letter-spacing:.5px;text-decoration:none}
+.logo b{color:var(--tile);font-weight:600}
+.btn{display:inline-block;font:700 1rem var(--body);text-decoration:none;border:0;border-radius:6px;padding:.8rem 1.4rem;cursor:pointer}
+.btn-go{background:var(--rope);color:var(--deep)}
+.btn-go:hover{background:#ffe07a}
+.btn-line{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.45)}
+.btn-line:hover{box-shadow:inset 0 0 0 2px #fff}
+.nav .btn{padding:.55rem 1.1rem;font-size:.95rem}
+
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:44px;align-items:center;padding:36px 0 64px}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(2.2rem,4.6vw,3.6rem);line-height:1.08;letter-spacing:.2px;text-wrap:balance}
+.hero p{margin:20px 0 28px;font-size:1.1rem;color:#cfe6f3;max-width:34em}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+
+/* ── pool ── */
+.pool{background:var(--water);border-radius:10px;border:6px solid #dff3fa;position:relative;overflow:hidden;
+  background-image:radial-gradient(ellipse at 30% 20%,rgba(255,255,255,.16),transparent 55%)}
+.lane{position:relative;height:44px;display:flex;align-items:center}
+.lane+.lane{border-top:5px solid transparent;
+  border-image:repeating-linear-gradient(90deg,var(--flag) 0 9%,transparent 9% 9.01%,#fff 9.01% 14%,var(--rope) 14% 19%,#fff 19% 24%,var(--rope) 24% 29%,#fff 29% 34%,var(--rope) 34% 39%,#fff 39% 44%,var(--rope) 44% 49%,#fff 49% 54%,var(--rope) 54% 59%,#fff 59% 64%,var(--rope) 64% 69%,#fff 69% 74%,var(--rope) 74% 79%,#fff 79% 84%,var(--rope) 84% 91%,var(--flag) 91% 100%) 5}
+.lane-n{position:absolute;left:8px;font:600 .95rem var(--display);color:rgba(255,255,255,.75);z-index:2}
+.lane-name{position:absolute;right:10px;font-size:.78rem;color:rgba(255,255,255,.8);z-index:2;white-space:nowrap}
+.sw{position:absolute;left:0;top:50%;width:26px;height:10px;margin-top:-5px;border-radius:6px;background:#fff;will-change:transform}
+.sw::after{content:"";position:absolute;top:1px;height:8px;width:46px;border-radius:6px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.45))}
+.sw.fwd::after{right:24px}
+.sw.back::after{left:24px;transform:scaleX(-1)}
+.sw.done::after{display:none}
+.board{background:#021727;border-radius:10px;margin-top:12px;padding:14px 16px;color:#fff}
+.board-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.board-ev{font:500 1.05rem var(--display);letter-spacing:.4px}
+.clock{font:600 1.7rem var(--display);font-variant-numeric:tabular-nums;color:var(--rope)}
+.board ol{list-style:none;margin-top:8px;display:grid;grid-template-columns:1fr 1fr;gap:2px 22px;min-height:84px}
+.board li{display:flex;justify-content:space-between;gap:8px;font-size:.9rem;border-bottom:1px solid rgba(255,255,255,.1);padding:3px 0}
+.board li span:last-child{font:500 .98rem var(--display);font-variant-numeric:tabular-nums;color:var(--tile)}
+.board-foot{display:flex;justify-content:space-between;align-items:center;margin-top:10px;gap:10px;font-size:.82rem;color:#9fc2d6}
+.again{background:none;border:0;color:var(--rope);font:700 .9rem var(--body);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+
+/* ── sections ── */
+section{padding:72px 0}
+h2{font-family:var(--display);font-weight:600;font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.15;margin-bottom:10px}
+.lead{color:var(--muted);max-width:40em;margin-bottom:34px}
+
+/* meet day: a real sequence, hence the numbers */
+.day{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border-top:5px solid var(--water)}
+.day li{counter-increment:s;padding:18px 18px 0 0;position:relative}
+.day li::before{content:counter(s);font:600 2.4rem var(--display);color:var(--water);display:block;line-height:1}
+.day h3{font-size:1.05rem;margin:8px 0 6px;min-height:2.6em}
+/* number, title and text share grid rows across the columns, so every description starts on one line */
+@supports (grid-template-rows:subgrid){
+  .day li{display:grid;grid-template-rows:subgrid;grid-row:span 3;align-content:start}
+  .day h3{min-height:0}
+}
+.day p{font-size:.93rem;color:var(--muted)}
+
+/* roles */
+.roles{background:#fff;border-block:1px solid #d5eaf3}
+.role-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:26px}
+.role-tabs button{font:700 .98rem var(--body);background:none;border:0;border-bottom:4px solid transparent;padding:.55rem .9rem;cursor:pointer;color:var(--muted)}
+.role-tabs button[aria-selected=true]{color:var(--ink);border-color:var(--rope)}
+.role-pane{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.role-pane[hidden]{display:none}
+.role-pane h3{font:600 1.5rem var(--display);margin-bottom:10px}
+.role-pane ul{padding-left:1.1em}
+.role-pane li{margin:.45em 0}
+.role-pane .note{margin-top:14px;font-size:.92rem;color:var(--muted)}
+.mock{background:var(--deep);color:#fff;border-radius:14px;padding:18px;font-size:.9rem}
+.mock-title{font:500 1rem var(--display);color:var(--tile);margin-bottom:10px}
+.mock table{width:100%;border-collapse:collapse}
+.mock td{padding:5px 6px;border-bottom:1px solid rgba(255,255,255,.12)}
+.mock td:last-child{text-align:right;font-family:var(--display);font-variant-numeric:tabular-nums}
+.ok{color:#5fe0b0}.wait{color:var(--rope)}
+.phone{max-width:290px;margin:0 auto;border:8px solid #0e3350;border-radius:28px;background:#f3fafd;color:var(--ink);padding:18px 16px;text-align:center}
+.phone .badge{display:inline-block;background:var(--water);color:#fff;border-radius:20px;padding:3px 14px;font-weight:700;font-size:.85rem}
+.phone .who{margin:10px 0 2px;font-weight:700}
+.phone .ev{font-size:.82rem;color:var(--muted)}
+.phone .t{font:600 2.6rem var(--display);font-variant-numeric:tabular-nums;margin:10px 0}
+.phone button{width:100%;border:0;border-radius:10px;padding:.85rem;font:700 1rem var(--body);cursor:pointer}
+.phone .go{background:#19c48c;color:#04301f}
+.phone .go.run{background:var(--flag);color:#fff}
+.phone .send{background:var(--deep);color:#fff;margin-top:8px}
+.phone .send:disabled{opacity:.35;cursor:default}
+.phone .st{min-height:1.4em;margin-top:8px;font-size:.85rem;font-weight:700;color:#0a7a5a}
+
+/* features: a dense list, not cards */
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 40px}
+.feat h3{font:600 1.2rem var(--display);padding-bottom:6px;border-bottom:3px solid var(--tile);margin-bottom:10px}
+.feat ul{list-style:none}
+.feat li{font-size:.95rem;padding:.28em 0}
+
+.fit{background:var(--deep);color:#fff}
+.fit .lead{color:#b7d5e6}
+.fit-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
+.fit h3{font:600 1.25rem var(--display);color:var(--tile);margin-bottom:8px}
+.fit p{color:#d7eaf4;font-size:.97rem}
+.honest{margin-top:36px;padding:16px 18px;border-left:5px solid var(--rope);background:rgba(255,255,255,.06);max-width:46em;font-size:.95rem;color:#e6f2f8}
+
+.need{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.need ul{padding-left:1.1em}
+.need li{margin:.5em 0}
+.end{background:var(--water);color:#fff;border-radius:14px;padding:34px;text-align:left}
+.end h2{margin-bottom:8px}
+.end p{margin-bottom:20px;color:#e3f4fb}
+footer{padding:28px 0 40px;font-size:.85rem;color:var(--muted)}
+
+@media(max-width:900px){
+  .hero,.role-pane,.need{grid-template-columns:1fr}
+  .day{grid-template-columns:1fr 1fr;border-top:0}
+  .day li{border-top:5px solid var(--water);margin-bottom:22px}
+  .feat,.fit-grid{grid-template-columns:1fr}
+  section{padding:52px 0}
+  .lane-name{display:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* ── contact form ── */
+.cform{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px;max-width:760px;margin-top:22px}
+.cform label{display:flex;flex-direction:column;gap:6px;font-weight:500;font-size:.95rem}
+.cform .wide{grid-column:1/-1}
+.cform input,.cform textarea{font:400 1rem var(--body);color:var(--ink);background:#fff;border:1.5px solid #c5dfec;border-radius:6px;padding:.7rem .8rem;width:100%}
+.cform textarea{resize:vertical}
+.cform .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.crow{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+#cf-status{font-size:.95rem}#cf-status.ok{color:#0a7a3a;font-weight:700}#cf-status.err{color:var(--flag);font-weight:700}
+@media(max-width:640px){.cform{grid-template-columns:1fr}}
+.nav-links{display:flex;gap:10px;align-items:center}
+.nav .btn{white-space:nowrap}
+.logo{white-space:nowrap}
+/* language switch: small muted links, the current language bold and underlined */
+.langs{display:inline-flex;gap:8px;align-items:center;margin-right:4px;font-size:.82rem;letter-spacing:.3px}
+.langs a{color:rgba(255,255,255,.65);text-decoration:none;font-weight:500;padding:2px 0}
+.langs a:hover{color:#fff}
+.langs a[aria-current]{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+/* phone: the logo stays on one line, "Contact" moves out of the header (it is in the footer and further down the page); the language switch stays */
+@media(max-width:640px){.nav{gap:8px 10px;padding:14px 0;flex-wrap:wrap}.nav-links{gap:8px;flex-wrap:wrap;justify-content:flex-end;margin-left:auto}.nav-extra{display:none}.nav .btn{padding:.5rem .7rem;font-size:.88rem}.logo{font-size:1.3rem}.langs{gap:6px;margin-right:0;font-size:.78rem}}
+@media(max-width:380px){.logo{font-size:1.15rem}.nav .btn{padding:.45rem .55rem;font-size:.84rem}.nav-links{gap:6px}}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="logo" href="#top">Aqua<b>Meet</b> Pro</a>
+      <span class="nav-links"><span class="langs"><a href="./">UA</a><a href="pl.html">PL</a><a href="en.html" aria-current="page">EN</a></span><a class="btn btn-line nav-extra" href="#contact">Contact</a><a class="btn btn-line" href="app.html?demo&lang=en">Demo</a><a class="btn btn-go" href="app.html?lang=en">Sign in</a></span>
+    </nav>
+
+    <header class="hero" id="top">
+      <div>
+        <h1>Run your swimming meet from one laptop and the judges' phones</h1>
+        <p>AquaMeet Pro collects entries from coaches, seeds the heats, takes times from the lane judges' phones and prints the official results. Parents see the results straight away, before the medals are even handed out.</p>
+        <div class="hero-cta">
+          <a class="btn btn-go" href="app.html?demo&lang=en">Try it without signing up</a>
+          <a class="btn btn-line" href="app.html?lang=en">Sign in</a>
+          <a class="btn btn-line" href="#day">How a meet day works</a>
+        </div>
+      </div>
+
+      <div aria-label="Heat demo">
+        <div class="pool" id="pool" role="img" aria-label="A pool seen from above: six lanes, swimmers racing 50 metres"></div>
+        <div class="board" aria-live="polite">
+          <div class="board-head">
+            <span class="board-ev">Heat 7, 50 m Freestyle, Girls 2013–2014</span>
+            <span class="clock" id="clock">0.00</span>
+          </div>
+          <ol id="finish"></ol>
+          <div class="board-foot">
+            <span id="board-note">This is what the scoreboard at the pool shows</span>
+            <button class="again" id="again" type="button">Run the heat again</button>
+          </div>
+        </div>
+      </div>
+    </header>
+  </div>
+</div>
+
+<section id="day">
+  <div class="wrap">
+    <h2>Meet day, step by step</h2>
+    <p class="lead">It used to mean stacks of cards, handheld stopwatches and results typed up late into the night. Now it goes like this:</p>
+    <ol class="day">
+      <li><h3>Coaches submit entries</h3><p>From a phone or as an Excel file. Mistakes are flagged straight away: wrong birth year, unknown event, duplicate entry.</p></li>
+      <li><h3>The organizer seeds the heats</h3><p>One button: by age group and entry time, fastest swimmers in the centre lanes. You can still move anyone by hand.</p></li>
+      <li><h3>The starter gives the signal</h3><p>The stopwatches on every lane judge's phone start at the same instant. Each judge only has to stop the clock in their own lane.</p></li>
+      <li><h3>The meet secretary confirms the times</h3><p>Results reach the laptop within seconds. Personal bests and qualifying standards are worked out for you.</p></li>
+      <li><h3>Official results are ready</h3><p>With signatures, places and team standings. Parents are already following the results through a link.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="roles" id="roles">
+  <div class="wrap">
+    <h2>What each person sees</h2>
+    <p class="lead">Pick a role. The lane judge's stopwatch is real: try timing a swim.</p>
+    <div class="role-tabs" role="tablist" aria-label="Roles">
+      <button role="tab" aria-selected="true" aria-controls="r-org" id="t-org">Organizer</button>
+      <button role="tab" aria-selected="false" aria-controls="r-sec" id="t-sec" tabindex="-1">Meet secretary</button>
+      <button role="tab" aria-selected="false" aria-controls="r-tr" id="t-tr" tabindex="-1">Coach</button>
+      <button role="tab" aria-selected="false" aria-controls="r-j" id="t-j" tabindex="-1">Lane judge</button>
+      <button role="tab" aria-selected="false" aria-controls="r-p" id="t-p" tabindex="-1">Parents</button>
+    </div>
+
+    <div class="role-pane" id="r-org" role="tabpanel" aria-labelledby="t-org">
+      <div>
+        <h3>The organizer runs the whole meet</h3>
+        <ul>
+          <li>Sets up the meet, its days, the programme of events and the breaks</li>
+          <li>Invites coaches and sees who has confirmed</li>
+          <li>Generates the heats and prints start cards</li>
+          <li>Hands out QR codes to the lane judges and sees whose phones are connected</li>
+          <li>Prints the programme with an estimated start time for every event</li>
+        </ul>
+        <p class="note">Works on a laptop or a tablet. If the internet drops, the data stays on the device and syncs later.</p>
+      </div>
+      <div class="mock" aria-hidden="true">
+        <div class="mock-title">Schedule, day 1</div>
+        <table>
+          <tr><td>1. 50 m Freestyle</td><td>~10:20</td></tr>
+          <tr><td>2. 50 m Backstroke</td><td>~11:05</td></tr>
+          <tr><td>15 min break</td><td></td></tr>
+          <tr><td>3. 100 m IM</td><td>~12:10</td></tr>
+          <tr><td>Connected: lane judges 6 of 6, starter</td><td class="ok">ready</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="role-pane" id="r-sec" role="tabpanel" aria-labelledby="t-sec" hidden>
+      <div>
+        <h3>The meet secretary takes in the results</h3>
+        <ul>
+          <li>Sees the time from each lane judge and confirms it with one tap</li>
+          <li>Can enter a time by hand, or mark a swimmer DNS (did not start) or DSQ with the reason</li>
+          <li>Lanes still missing a result stand out at a glance</li>
+          <li>Before printing, the system warns you if anyone has been missed</li>
+        </ul>
+      </div>
+      <div class="mock" aria-hidden="true">
+        <div class="mock-title">Heat 7, times from the lane judges</div>
+        <table>
+          <tr><td>Lane 3, Isla Brooks</td><td class="ok">33.97 ✓</td></tr>
+          <tr><td>Lane 4, Freya Shaw</td><td class="ok">36.00 ✓</td></tr>
+          <tr><td>Lane 2, Ruby Reed</td><td class="wait">35.56 accept?</td></tr>
+          <tr><td>Lane 5, Olivia Ellis</td><td class="wait">waiting</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="role-pane" id="r-tr" role="tabpanel" aria-labelledby="t-tr" hidden>
+      <div>
+        <h3>The coach enters their swimmers</h3>
+        <ul>
+          <li>Receives an invitation and confirms the club is coming</li>
+          <li>Adds swimmers and events; entry times are filled in from previous meets</li>
+          <li>Sees only the heats with their own swimmers, and when each one is due to start</li>
+          <li>Follows results and personal bests while the meet is on</li>
+        </ul>
+        <p class="note">All of it from a phone. Other coaches' data stays hidden.</p>
+      </div>
+      <div class="mock" aria-hidden="true">
+        <div class="mock-title">My swimmers today</div>
+        <table>
+          <tr><td>Poppy Carter, heat 9, lane 4</td><td>~10:41</td></tr>
+          <tr><td>Leo Bennett, heat 14, lane 3</td><td>~11:02</td></tr>
+          <tr><td>Noah Fisher, 50 m Freestyle</td><td class="ok">34.06 PB</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="role-pane" id="r-j" role="tabpanel" aria-labelledby="t-j" hidden>
+      <div>
+        <h3>The lane judge times their own lane</h3>
+        <ul>
+          <li>Scans a QR code once for the whole day, no sign-up</li>
+          <li>Sees who is swimming in their lane in every heat</li>
+          <li>The stopwatch starts on the starter's signal; the judge stops it and sends the time</li>
+          <li>No signal? The time is saved and goes through as soon as the connection is back</li>
+        </ul>
+        <p class="note">Have a go: press Start, then Stop, then Send time.</p>
+      </div>
+      <div class="phone">
+        <span class="badge">Lane 4</span>
+        <div class="who">Isla Brooks</div>
+        <div class="ev">Heat 7, 50 m Freestyle</div>
+        <div class="t" id="j-t">0.00</div>
+        <button class="go" id="j-go" type="button">Start</button>
+        <button class="send" id="j-send" type="button" disabled>Send time</button>
+        <div class="st" id="j-st" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <div class="role-pane" id="r-p" role="tabpanel" aria-labelledby="t-p" hidden>
+      <div>
+        <h3>Parents follow the results from home or from the stands</h3>
+        <ul>
+          <li>Open the link from the organizer, no sign-up</li>
+          <li>See heats, lanes, results and places</li>
+          <li>The page updates while the meet is on</li>
+        </ul>
+        <p class="note">The link shows this meet only: name, birth year, club and result.</p>
+      </div>
+      <div class="mock" aria-hidden="true">
+        <div class="mock-title">50 m Freestyle, Girls 2013–2014</div>
+        <table>
+          <tr><td>1. Isla Brooks, Dolphin SC</td><td>33.97</td></tr>
+          <tr><td>2. Ruby Reed, Dolphin SC</td><td>35.56</td></tr>
+          <tr><td>3. Freya Shaw, Dolphin SC</td><td>36.00</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <h2>What the system does</h2>
+    <p class="lead">Everything listed here works today and is already in use at real meets.</p>
+    <div class="feat">
+      <div><h3>Entries</h3><ul>
+        <li>Coach account with their own swimmers</li>
+        <li>Excel import that explains every error</li>
+        <li>Duplicate check and bulk edits</li>
+        <li>Age groups in one step</li>
+        <li>Entry deadline, closing and reminders</li></ul></div>
+      <div><h3>Heats</h3><ul>
+        <li>Seeding by age group and entry time</li>
+        <li>25 m and 50 m pools, up to 10 lanes</li>
+        <li>Scratches and late entries</li>
+        <li>Estimated and actual start times</li>
+        <li>A6 start cards</li></ul></div>
+      <div><h3>Running the meet</h3><ul>
+        <li>Synchronised start for every lane judge</li>
+        <li>Stopwatch with split times</li>
+        <li>False start in one tap</li>
+        <li>Works offline and syncs later</li>
+        <li>Scoreboard for the big screen at the pool</li></ul></div>
+      <div><h3>Results</h3><ul>
+        <li>Qualifying standards from your own time table</li>
+        <li>Personal bests</li>
+        <li>Disqualification with the reason</li>
+        <li>Medallists and team standings on points</li>
+        <li>Relays, including mixed relays</li></ul></div>
+      <div><h3>Documents</h3><ul>
+        <li>Official results with signatures</li>
+        <li>Meet programme</li>
+        <li>Meet rules and conditions in Word</li>
+        <li>Excel: results, medallists, clubs</li>
+        <li>Save as PDF</li></ul></div>
+      <div><h3>After the meet</h3><ul>
+        <li>Archive of every meet</li>
+        <li>Swimmer profile with full history</li>
+        <li>Club rankings</li>
+        <li>Templates for your next meets</li>
+        <li>Backups</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="fit" id="fit">
+  <div class="wrap">
+    <h2>Who it is for</h2>
+    <p class="lead">The system was built at a children's swimming school in Ukraine, where all of this had been done by hand for years.</p>
+    <div class="fit-grid">
+      <div><h3>Swim schools and clubs</h3><p>In-house meets, time trials, club championships. One organizer and a few lane judges with phones.</p></div>
+      <div><h3>City and regional meets</h3><p>100–400 swimmers, 10–30 coaches from different clubs, several days, relays, team standings.</p></div>
+      <div><h3>Coaches</h3><p>Entries without spreadsheets and phone calls, a results history for every swimmer, personal bests.</p></div>
+    </div>
+    <p class="honest">To be upfront about the limits: timing is manual, with lane judges recording times on their phones. The system does not work with electronic touchpads on the pool walls yet.</p>
+  </div>
+</section>
+
+<section id="start">
+  <div class="wrap need">
+    <div>
+      <h2>What you need to get started</h2>
+      <ul>
+        <li>A laptop or tablet for the organizer</li>
+        <li>The lane judges' phones, one per lane</li>
+        <li>Internet at the pool; mobile data is enough</li>
+        <li>A printer for the results and start cards</li>
+      </ul>
+      <p class="lead" style="margin:16px 0 0">Nothing to install: the system opens in a browser. Once you sign in, a short tour for your role shows you around.</p>
+    </div>
+    <div class="end">
+      <h2>Try it at your own meet</h2>
+      <p>Start with the demo and its made-up data — no sign-up needed. Then register as a coach or sign in to your account.</p>
+      <span style="display:inline-flex;gap:10px;flex-wrap:wrap;justify-content:center"><a class="btn btn-go" href="app.html?demo&lang=en">Try the demo</a><a class="btn btn-line" href="app.html?lang=en">Sign in</a></span>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p class="lead">A question, a suggestion, or you would like to run your meet with the system — leave a message and we will get back to you.</p>
+    <form class="cform" id="cform" novalidate>
+      <label>Your name<input id="cf-name" name="name" maxlength="120" autocomplete="name"></label>
+      <label>Email or phone number for our reply *<input id="cf-contact" name="contact" maxlength="200" required autocomplete="email"></label>
+      <label class="wide">Message *<textarea id="cf-msg" name="message" rows="5" maxlength="4000" required></textarea></label>
+      <label class="hp" aria-hidden="true">Leave this field empty<input id="cf-site" name="website" tabindex="-1" autocomplete="off"></label>
+      <div class="wide crow"><button class="btn btn-go" type="submit" id="cf-send">Send</button><span id="cf-status" role="status"></span></div>
+      <p class="wide" style="font-size:.85rem;color:var(--muted);margin:0">By sending a message you agree to the <a href="privacy.html">privacy policy (in Ukrainian)</a>. We use your contact details only to reply.</p>
+    </form>
+  </div>
+</section>
+
+<footer><div class="wrap">© 2026 AquaMeet Pro. Swimming meet management system. All rights reserved. <a href="#contact">Contact</a> · <a href="privacy.html">Privacy policy (in Ukrainian)</a></div></footer>
+
+<script>
+// ── Hero heat: 50 m in a 25 m pool, there and back ──
+(function(){
+  const swimmers=[
+    {n:'Grace Murray',t:36.29},{n:'Ruby Reed',t:35.56},{n:'Isla Brooks',t:33.97},
+    {n:'Freya Shaw',t:36.00},{n:'Olivia Ellis',t:37.50},{n:'Amelia Hart',t:39.29}
+  ];
+  const pool=document.getElementById('pool'),clock=document.getElementById('clock'),fin=document.getElementById('finish');
+  pool.innerHTML=swimmers.map((s,i)=>`<div class="lane"><span class="lane-n">${i+1}</span><span class="lane-name">${s.n}</span><span class="sw fwd" id="sw${i}"></span></div>`).join('');
+  // 33.97 below a minute, 1:05.32 from a minute up
+  const fmt=t=>{const cs=Math.round(t*100),m=Math.floor(cs/6000),s=Math.floor(cs/100)%60,c=String(cs%100).padStart(2,'0');return(m?m+':'+String(s).padStart(2,'0'):String(s))+'.'+c};
+  const SPEED=5; // 5 seconds of demo = the whole heat
+  const maxT=Math.max(...swimmers.map(s=>s.t));
+  let raf=null;
+  function place(i,p){ // p: 0..1 share of the distance
+    const el=document.getElementById('sw'+i),w=pool.clientWidth-26-36;
+    const x=p<=.5?p*2:(1-p)*2;
+    el.style.transform=`translateX(${28+x*w}px)`;
+    el.className='sw '+(p>=1?'done':p<=.5?'fwd':'back');
+  }
+  function board(done){
+    fin.innerHTML=done.map((s,k)=>`<li><span>${k+1}. ${s.n}</span><span>${fmt(s.t)}</span></li>`).join('');
+  }
+  function finalState(){
+    swimmers.forEach((_,i)=>place(i,1));clock.textContent=fmt(maxT);
+    board([...swimmers].sort((a,b)=>a.t-b.t));
+  }
+  function run(){
+    cancelAnimationFrame(raf);fin.innerHTML='';
+    const t0=performance.now();
+    (function tick(now){
+      const t=(now-t0)/1000*(maxT/SPEED);
+      swimmers.forEach((s,i)=>place(i,Math.min(1,t/s.t)));
+      clock.textContent=fmt(Math.min(t,maxT));
+      board(swimmers.filter(s=>t>=s.t).sort((a,b)=>a.t-b.t));
+      if(t<maxT)raf=requestAnimationFrame(tick);
+    })(t0);
+  }
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)finalState();else setTimeout(run,500);
+  document.getElementById('again').addEventListener('click',run);
+  addEventListener('resize',()=>{if(clock.textContent===fmt(maxT))finalState();});
+})();
+
+// ── Roles: tabs with keyboard support ──
+(function(){
+  const tabs=[...document.querySelectorAll('.role-tabs [role=tab]')];
+  function pick(t){
+    tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});
+  }
+  tabs.forEach((t,i)=>{
+    t.addEventListener('click',()=>pick(t));
+    t.addEventListener('keydown',e=>{
+      const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!d)return;
+      const n=tabs[(i+d+tabs.length)%tabs.length];pick(n);n.focus();
+    });
+  });
+})();
+
+// ── A real lane judge stopwatch ──
+(function(){
+  const t=document.getElementById('j-t'),go=document.getElementById('j-go'),send=document.getElementById('j-send'),st=document.getElementById('j-st');
+  let t0=0,raf=null,val=0;
+  const fmt=ms=>{const cs=Math.floor(ms/10),m=Math.floor(cs/6000),s=Math.floor(cs/100)%60,c=String(cs%100).padStart(2,'0');return(m?m+':'+String(s).padStart(2,'0'):String(s))+'.'+c};
+  go.addEventListener('click',()=>{
+    if(raf){cancelAnimationFrame(raf);raf=null;val=performance.now()-t0;t.textContent=fmt(val);go.textContent='Start';go.classList.remove('run');send.disabled=false;st.textContent='';return;}
+    t0=performance.now();send.disabled=true;st.textContent='';go.textContent='Stop';go.classList.add('run');
+    (function tick(){t.textContent=fmt(performance.now()-t0);raf=requestAnimationFrame(tick);})();
+  });
+  send.addEventListener('click',()=>{send.disabled=true;st.textContent='Sent: '+fmt(val)+'. The meet secretary sees the time on the laptop.';});
+})();
+</script>
+<script>
+// ── Contact form: the message goes to the app's admin panel (the contact_submit function in Supabase) ──
+(function(){
+  var f=document.getElementById('cform');if(!f)return;
+  var t0=Date.now(),st=document.getElementById('cf-status'),btn=document.getElementById('cf-send');
+  function say(m,c){st.textContent=m;st.className=c||'';}
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('cf-name').value.trim(),contact=document.getElementById('cf-contact').value.trim(),msg=document.getElementById('cf-msg').value.trim();
+    if(contact.length<5){say('Please add an email or phone number so we can reply','err');return;}
+    if(msg.length<10){say('Please tell us a little more','err');return;}
+    // bots: the hidden field is filled in, or the form is sent within 3 seconds of the page opening
+    if(document.getElementById('cf-site').value||Date.now()-t0<3000){say('Thank you! Your message has been sent.','ok');f.reset();return;}
+    btn.disabled=true;say('Sending…');
+    fetch('https://nsyierctinrxltjzpwom.supabase.co/rest/v1/rpc/contact_submit',{method:'POST',headers:{'Content-Type':'application/json','apikey':'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5zeWllcmN0aW5yeGx0anpwd29tIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzg1MjA2NTksImV4cCI6MjA5NDA5NjY1OX0.zTOEtwMG4D_mJH_4Nk7nUEtCbnRKxh3iQ5NFGS7Smv8','Authorization':'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5zeWllcmN0aW5yeGx0anpwd29tIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzg1MjA2NTksImV4cCI6MjA5NDA5NjY1OX0.zTOEtwMG4D_mJH_4Nk7nUEtCbnRKxh3iQ5NFGS7Smv8'},
+      body:JSON.stringify({p_name:name,p_contact:contact,p_message:msg,p_ua:navigator.userAgent.slice(0,180)})})
+    .then(function(r){if(!r.ok)throw new Error(r.status);say('Thank you! Your message has been sent, and we will reply.','ok');f.reset();})
+    .catch(function(){say('Could not send the message. Please try again a little later.','err');})
+    .then(function(){btn.disabled=false;});
+  });
+})();
+</script>
+</body>
+</html>
