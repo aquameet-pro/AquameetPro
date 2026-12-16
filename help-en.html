@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Help — AquaMeet Pro</title>
+<meta name="description" content="AquaMeet Pro guide for the organizer, secretary, coach and lane judge: from creating a meet to official results, finals, records and diplomas.">
+<link rel="canonical" href="https://aquameet-pro.github.io/AquameetPro/help-en.html">
+<link rel="alternate" hreflang="uk" href="https://aquameet-pro.github.io/AquameetPro/help.html">
+<link rel="alternate" hreflang="pl" href="https://aquameet-pro.github.io/AquameetPro/help-pl.html">
+<link rel="alternate" hreflang="en" href="https://aquameet-pro.github.io/AquameetPro/help-en.html">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#04213a;--water:#0b7fc0;--tile:#a5e4f4;--foam:#f3fafd;--rope:#ffd23f;--ink:#0a2a43;--muted:#4d6b80;--line:#cfe6f1}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{font-family:'Onest',system-ui,sans-serif;color:var(--ink);background:var(--foam);line-height:1.6;font-size:16.5px}
+a{color:var(--water)}
+.top{background:var(--deep);color:#fff}
+.bar{max-width:1180px;margin:0 auto;padding:16px 20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-family:'Oswald','Arial Narrow',sans-serif;font-size:1.45rem;letter-spacing:.5px;text-decoration:none;color:#fff}
+.logo b{color:var(--tile);font-weight:600}
+.bar .sp{flex:1}
+.bar a.lnk{color:#d7eef9;font-size:.93rem}
+.bar input{font:400 .95rem 'Onest',sans-serif;padding:.5rem .7rem;border-radius:6px;border:0;width:230px;max-width:100%}
+.lay{max-width:1180px;margin:0 auto;padding:26px 20px 70px;display:grid;grid-template-columns:250px minmax(0,1fr);gap:34px}
+nav.toc{position:sticky;top:14px;align-self:start;max-height:calc(100vh - 28px);overflow:auto;font-size:.92rem;padding-right:6px}
+nav.toc b{display:block;margin:14px 0 4px;font-size:.74rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+nav.toc a{display:block;padding:3px 0;color:var(--ink);text-decoration:none}
+nav.toc a:hover{color:var(--water)}
+h1{font:600 2.1rem/1.15 'Oswald','Arial Narrow',sans-serif;margin-bottom:6px}
+h2{font:600 1.55rem/1.2 'Oswald','Arial Narrow',sans-serif;margin:44px 0 6px;padding-top:14px;border-top:3px solid var(--water)}
+h3{font-size:1.1rem;margin:26px 0 8px}
+p,li{margin-bottom:9px}
+ul,ol{padding-left:22px;margin-bottom:10px}
+.lead{color:var(--muted);margin-bottom:14px}
+.role{display:inline-block;font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:20px;background:#e1f1f9;color:#075985;margin-left:6px;vertical-align:middle;white-space:nowrap}
+.tip{background:#fff;border:1px solid var(--line);border-left:5px solid var(--rope);border-radius:8px;padding:12px 16px;margin:14px 0}
+.warn{background:#fff7f5;border:1px solid #f3c9c2;border-left:5px solid #e4483a;border-radius:8px;padding:12px 16px;margin:14px 0}
+kbd,.btn{display:inline-block;background:#fff;border:1px solid #b9d9e8;border-radius:5px;padding:0 6px;font:500 .9em 'Onest',sans-serif;white-space:nowrap}
+table{width:100%;border-collapse:collapse;margin:10px 0 14px;font-size:.94rem;background:#fff}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#e6f3fa}
+figure{margin:14px 0 18px}figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;box-shadow:0 2px 12px rgba(4,33,58,.08)}figcaption{font-size:.85rem;color:var(--muted);margin-top:5px}
+section.hide{display:none}
+.none{display:none;color:var(--muted);padding:20px 0}
+footer{border-top:1px solid var(--line);padding:20px;color:var(--muted);font-size:.9rem;text-align:center}
+@media(max-width:860px){.lay{grid-template-columns:1fr}nav.toc{position:static;max-height:none;border:1px solid var(--line);border-radius:8px;padding:10px 14px;background:#fff}}
+@media print{figure{break-inside:avoid;max-width:150mm}.top,nav.toc,footer{display:none}.lay{display:block;padding:0}body{background:#fff;font-size:11pt}h2{break-after:avoid}section{break-inside:auto}a{color:inherit;text-decoration:none}}
+</style>
+</head>
+<body>
+<div class="top"><div class="bar">
+  <a class="logo" href="en.html">Aqua<b>Meet</b> Pro</a>
+  <span style="opacity:.8">Help</span>
+  <span class="sp"></span>
+  <input id="q" type="search" placeholder="Search the help…" aria-label="Search the help">
+  <a class="lnk" href="app.html?demo&lang=en">Demo</a>
+  <a class="lnk" href="app.html?lang=en">Sign in</a>
+  <a class="lnk" href="#" onclick="window.print();return false">Print / PDF</a>
+</div></div>
+
+<div class="lay">
+<nav class="toc" aria-label="Contents">
+  <b>Getting started</b>
+  <a href="#start">Sign-in, roles, demo</a>
+  <a href="#nav">Screen and tabs</a>
+  <b>Organizer and secretary</b>
+  <a href="#comp">1. Create a meet</a>
+  <a href="#schedule">2. Schedule and age groups</a>
+  <a href="#entries">3. Swimmers and entries</a>
+  <a href="#confirm">4. Confirmations for clubs</a>
+  <a href="#heats">5. Heats</a>
+  <a href="#judges">6. Judges with phones</a>
+  <a href="#results">7. Results</a>
+  <a href="#finals">8. Finals and swim-offs</a>
+  <a href="#relays">9. Relays</a>
+  <a href="#protocol">10. Results protocol and medalists</a>
+  <a href="#records">11. Records and points</a>
+  <a href="#diplomas">12. Diplomas</a>
+  <a href="#lenex">13. Excel and Lenex</a>
+  <a href="#docs">14. Meet rules and printing</a>
+  <a href="#settings">15. Settings and backup</a>
+  <b>Other roles</b>
+  <a href="#trainer">Coach</a>
+  <a href="#judge">Lane judge</a>
+  <a href="#parents">Parents and spectators</a>
+  <b>Getting help</b>
+  <a href="#faq">If something goes wrong</a>
+</nav>
+
+<main>
+<h1>AquaMeet Pro Help</h1>
+<p class="lead">A step-by-step guide: from creating a meet to official results and diplomas. Updated 27 November 2026.</p>
+<p class="none" id="none">Nothing found. Try another word.</p>
+
+<section id="start">
+<h2>Sign-in, roles, demo</h2>
+<p>The system runs in a browser (Chrome, Edge, Safari) on a computer, tablet or phone. There is nothing to install.</p>
+<h3>Try it without signing up</h3>
+<p>On the home page press <span class="btn">Try it without signing up</span>. A demo with made-up data opens in the organizer role: you can generate heats, enter results, build finals and print diplomas. Everything is stored only in your browser. Links for judges, invitations for coaches and public links do not work in the demo.</p>
+<h3>Signing up and signing in</h3>
+<ol>
+  <li>Press <span class="btn">Sign in</span> → the “Sign up” tab. Enter your name, email, password, city and club.</li>
+  <li>A new user gets the coach role. The organizer role is assigned by the administrator — write to us through the contact form on the home page.</li>
+  <li>Forgot your password? Press “Forgot password?” on the sign-in screen and a message will be sent to your email.</li>
+</ol>
+<h3>Roles</h3>
+<table>
+  <tr><th>Role</th><th>What they do</th></tr>
+  <tr><td>Organizer</td><td>Creates meets, runs everything from entries to official results, invites coaches, appoints a secretary.</td></tr>
+  <tr><td>Secretary</td><td>Works in the meets of their organizer: entries, heats, results. Two people can work at the same time from different devices.</td></tr>
+  <tr><td>Coach</td><td>Keeps a list of their own swimmers, submits entries to the meets they are invited to, sees heats and results.</td></tr>
+  <tr><td>Judge</td><td>No account needed: scans the QR code of their lane and records the time on a phone.</td></tr>
+</table>
+<p>After your first sign-in a short tour for your role starts. You can replay it with the 🎓 button in the header.</p>
+</section>
+
+<section id="nav">
+<h2>Screen and tabs</h2>
+<p>In the header: the meet selector, <span class="btn">＋ Meet</span>, <span class="btn">⬇ Backup</span>, <span class="btn">⬆ Restore</span>, 🎓 tour, 📖 help, 💬 report a problem, 🔔 notifications.</p>
+<table>
+  <tr><th>Tab</th><th>What it is for</th></tr>
+  <tr><td>🏠 Home</td><td>Meet overview, status, entry fees, news.</td></tr>
+  <tr><td>📅 Schedule</td><td>Days, events, order, relays of the day, estimated times.</td></tr>
+  <tr><td>👥 Swimmers</td><td>Swimmers and entries, import, confirmations for clubs.</td></tr>
+  <tr><td>🏊 Heats</td><td>Seeding into heats and lanes, finals, links for judges.</td></tr>
+  <tr><td>🏁 Results</td><td>Entering times and statuses, accepting times from the judges.</td></tr>
+  <tr><td>📋 Results protocol</td><td>Start list and official results, Excel, Lenex, public link.</td></tr>
+  <tr><td>🏆 Medalists</td><td>Places 1–3, team scores, records, diplomas.</td></tr>
+  <tr><td>🤝 Relays</td><td>Relay teams, heats and results.</td></tr>
+  <tr><td>🏊 Athletes</td><td>Database of swimmers with their history.</td></tr>
+  <tr><td>📚 Archive &amp; ranking</td><td>Past meets and club ranking.</td></tr>
+  <tr><td>📜 Meet rules, 📇 A6 cards</td><td>The meet rules document and start cards.</td></tr>
+  <tr><td>⚙️ Settings</td><td>Country, age groups, templates, backups.</td></tr>
+</table>
+<p>On a phone the tabs are at the bottom; the rest are under the “More” button.</p>
+<figure><a href="help-img/home-en.png" target="_blank" rel="noopener"><img src="help-img/home-en.png" alt="Home: meet overview, status and tabs" loading="lazy" width="1280" height="800"></a><figcaption>Home: meet overview, status and tabs</figcaption></figure>
+</section>
+
+<section id="comp">
+<h2>1. Create a meet <span class="role">organizer</span></h2>
+<ol>
+  <li><span class="btn">＋ Meet</span> in the header.</li>
+  <li>Fill in the name, dates, pool (25 or 50 m), venue and organizer.</li>
+  <li>Tick the <strong>active lanes</strong>: the system will skip a lane that is switched off.</li>
+  <li>Choose the <strong>competition format</strong>: timed finals, heats + final A, heats + finals A and B, or heats + semifinals + final. You can change the format later and set it separately for each event (section 8).</li>
+  <li>If you wish, expand “Details for the meet rules”: officials, director, fees, contacts, awards text. These fields go into the meet rules, the results and the diplomas.</li>
+</ol>
+<p>To change the data later, use “✏ Meet details” on the Home tab. The meet status (Planning → Active → Finished) is also changed on the Home tab.</p>
+<div class="tip">The “Registration closed” checkbox stops coaches from adding new swimmers — handy after the entry deadline.</div>
+</section>
+
+<section id="schedule">
+<h2>2. Schedule and age groups <span class="role">organizer</span></h2>
+<h3>Days and events</h3>
+<ol>
+  <li>“📅 Schedule” → <span class="btn">＋ Add day</span>: date, start time, length of the opening ceremony.</li>
+  <li>Tick the distances and strokes for that day and put them in the order they will be swum.</li>
+  <li>If there are relays that day, tick “There are relays on this day” and choose the types.</li>
+</ol>
+<p>An event can be placed on one day only. The schedule shows an estimated start time for every event, based on the entry times.</p>
+<h3>Age groups</h3>
+<p>“⚙️ Settings” → “Age groups”: a name and birth years from–to. <span class="btn">⚡ Generate groups</span> creates groups year by year in one step. If girls and boys are split differently, create separate groups for each gender. You can set different groups for particular events (“Groups per event”). Relays have their own groups.</p>
+</section>
+
+<section id="entries">
+<h2>3. Swimmers and entries <span class="role">organizer</span> <span class="role">secretary</span> <span class="role">coach</span></h2>
+<p>There are four ways to collect entries.</p>
+<h3>By hand</h3>
+<p>“👥 Swimmers” → <span class="btn">＋ Swimmer</span>: the swimmer’s details, ticks for the events, the entry time in the format <kbd>min:sec:hundredths</kbd> and, if needed, “Exhibition”. <span class="btn">⚡ Guest</span> quickly adds a swimmer without entries.</p>
+<h3>Coaches enter their own swimmers</h3>
+<p>Invite coaches on the “🗂 My meets” tab. A coach confirms that the club is coming and enters their swimmers from their own account — they appear in your meet automatically (see “Coach”).</p>
+<h3>Excel file</h3>
+<ol>
+  <li><span class="btn">📥 Excel template</span> — download the blank form and send it to the coaches. For now the template is generated in Ukrainian.</li>
+  <li><span class="btn">📊 Excel import</span> — choose the completed file.</li>
+  <li>Check the preview: how many entries, how many new swimmers, what was rejected and why. Rejected rows can be downloaded as a separate file and sent back to the coach.</li>
+  <li><span class="btn">✅ Import</span>. Made a mistake? Press “Cancel” in the message at the bottom.</li>
+</ol>
+<h3>Lenex file</h3>
+<p>The same “Excel import” button accepts <kbd>.lxf</kbd> and <kbd>.lef</kbd> files from Splash Meet Manager, Team Manager and other programs (section 13).</p>
+<div class="tip">Swimmers who are already entered are not duplicated: the system matches them by last name, first name and birth year, and tells namesakes apart by gender, club and city.</div>
+<figure><a href="help-img/athletes-en.png" target="_blank" rel="noopener"><img src="help-img/athletes-en.png" alt="The “Swimmers” tab: list of entries, import, confirmations" loading="lazy" width="1280" height="800"></a><figcaption>The “Swimmers” tab: list of entries, import, confirmations</figcaption></figure>
+</section>
+
+<section id="confirm">
+<h2>4. Entry confirmations for clubs <span class="role">organizer</span> <span class="role">secretary</span></h2>
+<p>“👥 Swimmers” → <span class="btn">📄 Confirmations</span>. A document is built for each club: swimmers, events with entry times, relays with their line-ups, entry fees, scratched swimmers, space for signatures.</p>
+<ul>
+  <li>🖨 — print or save as PDF for one club or for all of them at once.</li>
+  <li>✓ “Mark as sent” — remembers the entry as sent. The next document will show what has been <strong>added</strong> and what has been <strong>withdrawn</strong> since then.</li>
+</ul>
+<figure><a href="help-img/confirm-en.png" target="_blank" rel="noopener"><img src="help-img/confirm-en.png" alt="Entry confirmations: clubs, fees, changes" loading="lazy" width="1280" height="800"></a><figcaption>Entry confirmations: clubs, fees, changes</figcaption></figure>
+</section>
+
+<section id="heats">
+<h2>5. Heats <span class="role">organizer</span> <span class="role">secretary</span></h2>
+<ol>
+  <li>“🏊 Heats” → <span class="btn">⚡ Generate heats</span>.</li>
+  <li>The system follows the schedule: from the slowest to the fastest, the fastest swimmers in the last heat, and within a heat the fastest in the centre lane.</li>
+  <li>If an event has fewer than three girls or three boys, they swim in a mixed heat; places are still counted separately.</li>
+</ol>
+<h3>Manual changes</h3>
+<ul>
+  <li><strong>Swap two swimmers:</strong> ⇄ on one lane, then ⇄ on the other.</li>
+  <li><strong>Scratch a swimmer:</strong> “Scratch” — the lane becomes free and the results will show DNS; you can undo it.</li>
+  <li><strong>Late entry:</strong> after you add the swimmer, the system offers a free lane or a new heat.</li>
+</ul>
+<div class="warn">Generating again resets all heats, the judges’ QR codes and any finals already built. Once the meet has started, use manual changes.</div>
+<p><span class="btn">🖨 Print heats</span> — the start list. “📇 A6 cards” — start cards, 4 per sheet.</p>
+<figure><a href="help-img/heats-en.png" target="_blank" rel="noopener"><img src="help-img/heats-en.png" alt="Heats: lanes, estimated start time, buttons for generating heats, finals and links for judges" loading="lazy" width="1280" height="800"></a><figcaption>Heats: lanes, estimated start time, buttons for generating heats, finals and links for judges</figcaption></figure>
+</section>
+
+<section id="judges">
+<h2>6. Judges with phones <span class="role">organizer</span></h2>
+<ol>
+  <li>“🏊 Heats” → <span class="btn">📱 Links for judges</span>. You get a QR code for each lane and a separate one for the starter.</li>
+  <li>A judge scans the QR code of their lane once and sees all their heats for the whole day.</li>
+  <li>Before a heat, press <span class="btn">📍 Mark</span> next to it — the heat becomes active on the judges’ phones.</li>
+  <li>The starter (or you) presses <span class="btn">▶ START</span> — the stopwatches of all judges start at the same moment. Each judge stops the time in their own lane and sends it.</li>
+  <li>The time arrives on the “🏁 Results” tab in the “From judge” column. Press ✓ to accept it.</li>
+</ol>
+<p>The “Synchronized start timer” and “Readiness confirmation” options are switched on in the meet details. Relays have their own links for judges — on the “🤝 Relays” tab.</p>
+<div class="tip">After heats are generated or a final is built, the judges must refresh the page on their phones — then they will see the new heats.</div>
+<h3>Scoreboard for the hall</h3>
+<p>“🏊 Heats” → <span class="btn">📺 Scoreboard</span>: a link and a QR code. Open it on a TV, a projector or a laptop connected to a big screen and press “Full screen” (or F11). No sign-in is needed.</p>
+<ul>
+  <li><strong>In the water now:</strong> the event, the heat number, the lanes with names and clubs. After the starter’s signal the stopwatch runs; once the results are accepted, the time, the place in the heat and a record mark appear.</li>
+  <li><strong>Up next:</strong> the line-up of the next heat.</li>
+  <li><strong>Results:</strong> the most recent finished heats.</li>
+</ul>
+<p>The scoreboard switches by itself when you make a heat active. A relay heat is shown with the <span class="btn">📺 To scoreboard</span> button next to it in the relay results.</p>
+</section>
+
+<section id="results">
+<h2>7. Results <span class="role">organizer</span> <span class="role">secretary</span></h2>
+<div class="warn">Results can be entered when the meet has the status <strong>“Active”</strong>. In the “Planning” status entry is locked — change the status on the Home tab or with the “Start the meet” button.</div>
+<ul>
+  <li><strong>The time</strong> is typed into the field next to the swimmer: <kbd>1:02.35</kbd>; <kbd>01:02:35</kbd> or <kbd>28.5</kbd> also work. Enter moves to the next swimmer.</li>
+  <li><strong>DNS</strong> — did not start. <strong>DNF</strong> — did not finish.</li>
+  <li><strong>DSQ</strong> — disqualification. A list of standard reasons opens: general ones, those for the stroke of this heat, those for relays. There are also “Own reason” and “Without a reason”. The reason goes into the results.</li>
+  <li>A <strong>personal best</strong> (⭐ PB) is detected automatically. Sports ranks are worked out only for Ukraine (the country is set in Settings).</li>
+</ul>
+<p>The organizer and the secretary can enter results at the same time from different devices: each result is saved separately, so they do not overwrite each other.</p>
+<figure><a href="help-img/results-en.png" target="_blank" rel="noopener"><img src="help-img/results-en.png" alt="Results: time, the DNS, DSQ and DNF buttons, personal best, the “From judge” column" loading="lazy" width="1280" height="800"></a><figcaption>Results: time, the DNS, DSQ and DNF buttons, personal best, the “From judge” column</figcaption></figure>
+</section>
+
+<section id="finals">
+<h2>8. Finals, semifinals, swim-offs <span class="role">organizer</span> <span class="role">secretary</span></h2>
+<p>“🏊 Heats” → <span class="btn">🏁 Finals</span>. In this window you set:</p>
+<ul>
+  <li>the format of the meet and the format of a particular event (for example, 50–100 m with a final, 400 m as timed finals);</li>
+  <li>one final per gender (open) or a separate final for each age group;</li>
+  <li>how many swimmers are in the final, how many reserves, and the day of the finals;</li>
+  <li>circle seeding: the fastest swimmers are spread over the last three heats (for 400 m and longer — over the last two).</li>
+</ul>
+<h3>The sequence</h3>
+<ol>
+  <li>Run the heats and enter the results.</li>
+  <li>In the “Finals” window press <span class="btn">🏁 Final</span> (or “🏁 Semifinals”) next to the event. The best swimmers go into the final with lanes assigned from the centre; a message shows the reserves.</li>
+  <li>The final appears on “Heats” and “Results” as an ordinary heat with a round label. Final B is swum before final A.</li>
+  <li>With semifinals: twice as many swimmers advance from the heats into two semifinals, then “🏁 Final” is built from the semifinal times.</li>
+</ol>
+<h3>A tie for the last qualifying place</h3>
+<p>The system will not build the final and offers a <span class="btn">🔁 Swim-off</span>. It is a separate heat; after its result is entered, build the final again.</p>
+<h3>Final places</h3>
+<p>First final A, then final B, then the semifinalists by semifinal time, then everyone else by their heat times. A swimmer with DNS, DSQ or DNF in the final gets no place. “Exhibition” swimmers do not advance to the final.</p>
+<figure><a href="help-img/finals-en.png" target="_blank" rel="noopener"><img src="help-img/finals-en.png" alt="The “Format &amp; finals” window: settings and the “Final” button next to each event" loading="lazy" width="1280" height="800"></a><figcaption>The “Format &amp; finals” window: settings and the “Final” button next to each event</figcaption></figure>
+</section>
+
+<section id="relays">
+<h2>9. Relays <span class="role">organizer</span> <span class="role">secretary</span> <span class="role">coach</span></h2>
+<ol>
+  <li>“🤝 Relays” → <span class="btn">＋ Team</span>: type (4×50, 4×100, 4×200; freestyle, medley, mixed), gender, club, a line-up of four swimmers, entry time.</li>
+  <li>The age group of a team is set by its oldest member.</li>
+  <li>Generate the relay heats and hand out the separate links for judges.</li>
+  <li>The team result and the split times are entered on the same tab.</li>
+</ol>
+<p>A coach can submit an entry for their team — the organizer accepts it or rejects it with a reason.</p>
+</section>
+
+<section id="protocol">
+<h2>10. Results protocol and medalists</h2>
+<h3>Results protocol</h3>
+<p>“📋 Results protocol” has two modes: <strong>Preliminary</strong> (the start list, before any results) and <strong>Official</strong>. The official results show the place, the time, points, a record mark and, for events with a final, the final time and the heat time. The rank column appears only when the country is Ukraine.</p>
+<ul>
+  <li><span class="btn">🔗 Share</span> — a public link for parents and coaches. Results update by themselves.</li>
+  <li><span class="btn">📊 Excel</span>, <span class="btn">🌐 Lenex</span> — export (section 13).</li>
+  <li><span class="btn">🖨 Print</span> — with space for signatures; you can tick “event on new page”.</li>
+</ul>
+<figure><a href="help-img/protocol-en.png" target="_blank" rel="noopener"><img src="help-img/protocol-en.png" alt="Official results: places, times, points" loading="lazy" width="1280" height="800"></a><figcaption>Official results: places, times, points</figcaption></figure>
+<h3>Medalists and team scores</h3>
+<p>“🏆 Medalists” shows places 1–3 in every event. Below are the <strong>team scores</strong>: choose a points system (7-5-4-3-2-1, 9-7-6-5-4-3-2-1, 10-8-6-5-4-3-2-1 or your own); relays can count double. Equal times share a place.</p>
+</section>
+
+<section id="records">
+<h2>11. Records and World Aquatics points</h2>
+<h3>Records</h3>
+<ol>
+  <li><span class="btn">🏆 Records</span> (on “Medalists” or “Results protocol”) → “＋ New table”: a name (“Pool records”, “School records”…), a 25 or 50 m pool and, if you wish, separate records by age.</li>
+  <li>Tick the checkbox “Check results of «meet name» against this table”.</li>
+  <li>A broken record is marked with a red <strong>NR</strong> in the results, on the medalists tab and on the public page.</li>
+  <li>“Save the new records” writes them into the table; the previous record holder stays in the history. An empty table can be filled with the results of the meet.</li>
+</ol>
+<p>A record is never overwritten automatically — so that a mistyped time does not become a record.</p>
+<figure><a href="help-img/records-en.png" target="_blank" rel="noopener"><img src="help-img/records-en.png" alt="Records: records broken at the meet and the table" loading="lazy" width="1280" height="800"></a><figcaption>Records: records broken at the meet and the table</figcaption></figure>
+<h3>Points</h3>
+<p>The “Points” column is calculated from the official World Aquatics base times (1000 points = the world record). It is switched off with the “WA points” checkbox in the results protocol. “Medalists” has a list of the best swimmers by points — for a “best swimmer of the meet” award. There are no points for 25 m events.</p>
+</section>
+
+<section id="diplomas">
+<h2>12. Diplomas</h2>
+<p>“🏆 Medalists” → <span class="btn">🎖 Diplomas</span>.</p>
+<ul>
+  <li><strong>For:</strong> medalists, all swimmers (a participation diploma with the swimmer’s results) or everyone.</li>
+  <li><strong>Places:</strong> I only, I–III, I–VI, I–VIII; you can pick a single event.</li>
+  <li><strong>Relay:</strong> a diploma for each team member or one per team.</li>
+  <li><strong>Look:</strong> three templates, a landscape or portrait sheet, your own title, the school logo.</li>
+</ul>
+<p>The signatures are taken from the “Referee” and “Director” fields in the meet details. <span class="btn">🖨 Print / PDF</span> opens the print dialog — you can save a PDF from there.</p>
+<figure><a href="help-img/diplomas-en.png" target="_blank" rel="noopener"><img src="help-img/diplomas-en.png" alt="Diplomas: selection, template and preview" loading="lazy" width="1280" height="800"></a><figcaption>Diplomas: selection, template and preview</figcaption></figure>
+<div class="tip">Before the full print run, print one diploma on plain paper. The fonts are loaded from the internet.</div>
+</section>
+
+<section id="lenex">
+<h2>13. Excel and Lenex</h2>
+<p><strong>Lenex</strong> is the data exchange format used by swimming software (Splash Meet Manager, Swimrankings, federations).</p>
+<ul>
+  <li><strong>Export:</strong> “📋 Results protocol” → <span class="btn">🌐 Lenex</span>. The file contains the schedule, heats with lanes, entries, results, splits, relays, places and rounds (heats, semifinals, finals, swim-offs).</li>
+  <li><strong>Import:</strong> “👥 Swimmers” → “📊 Excel import” → an <kbd>.lxf</kbd> or <kbd>.lef</kbd> file. Swimmers, entries and relays are taken, as well as heat results if the file has them. Existing entries only get the result filled in.</li>
+  <li><strong>Excel:</strong> “📊 Excel” in the results protocol — results with places, points and the club ranking. For now the Excel file is generated in Ukrainian.</li>
+</ul>
+</section>
+
+<section id="docs">
+<h2>14. Meet rules and printing</h2>
+<ul>
+  <li>“📜 Meet rules” — a Word document built from the meet details: programme, officials, fees, awards, safety. For now this document is generated in Ukrainian.</li>
+  <li>“📇 A6 cards” — start cards or cards with results.</li>
+  <li>Every tab has its own print button: schedule, heats, results, results protocol, medalists, club ranking.</li>
+</ul>
+</section>
+
+<section id="settings">
+<h2>15. Settings and backups</h2>
+<ul>
+  <li><strong>Country and sports ranks.</strong> The country is chosen in Settings. Ukrainian sports ranks and their time standards are used only when the country is Ukraine; with any other country the rank column is not shown anywhere.</li>
+  <li><strong>Meet templates</strong> — save the age groups, programme and officials for your next meets.</li>
+  <li><strong>Backup.</strong> <span class="btn">⬇ Backup</span> in the header saves a file with all the data; <span class="btn">⬆ Restore</span> loads it back. Automatic copies for the last 3 days are in Settings.</li>
+</ul>
+<div class="tip">Make a backup before the meet day and after it. If the internet drops, the system keeps working and syncs when the connection is back.</div>
+</section>
+
+<section id="trainer">
+<h2>Coach</h2>
+<ol>
+  <li><strong>Sign up</strong> and enter your club and city.</li>
+  <li><strong>Athletes.</strong> Keep your own list: it is stored in your account and used for every meet.</li>
+  <li><strong>Invitation.</strong> When an organizer invites you to a meet, you get a 🔔 notification. On the “📬 Invitations” tab press “Confirm”.</li>
+  <li><strong>Entries.</strong> On the “👥 Swimmers” tab add your swimmers to events with their entry times. After registration is closed, changes are made by the organizer.</li>
+  <li><strong>Relays.</strong> On the “🤝 Relays” tab submit an entry for a team — the organizer will accept it or reject it with an explanation.</li>
+  <li><strong>On the meet day</strong> you see the heats, your swimmers’ lanes, the results, the results protocol and the medalists. “Heats” has a search by last name.</li>
+</ol>
+<p>A coach cannot enter results or change heats.</p>
+</section>
+
+<section id="judge">
+<h2>Lane judge</h2>
+<p><a href="judge-en.html" target="_blank" rel="noopener"><strong>🖨 One-page cheat sheet for the lane timekeeper</strong></a> — print it and put a copy at every lane.</p>
+<figure style="max-width:300px;float:right;margin:0 0 12px 22px"><a href="help-img/judge-en.png" target="_blank" rel="noopener"><img src="help-img/judge-en.png" alt="The judge’s screen on a phone" loading="lazy" width="500" height="760"></a><figcaption>The judge’s screen: lane, list of heats, stopwatch, sending the result</figcaption></figure>
+<ol>
+  <li>Scan the QR code of your lane with the phone camera (the organizer shows it to you). No account is needed.</li>
+  <li>The screen shows the lane number, the swimmer and the event. Check that it is your lane.</li>
+  <li>When the heat is active, press “✅ Confirm readiness” if asked.</li>
+  <li>The stopwatch starts by itself on the starter’s signal (or press start yourself). When the swimmer touches the wall, stop the time.</li>
+  <li>Check the time and press <span class="btn">✓ Send result</span>. The screen moves on to your next heat by itself.</li>
+</ol>
+<ul>
+  <li><strong>🚫 DNS</strong> — the swimmer did not come to the start. <strong>🏁 DNF</strong> — did not finish.</li>
+  <li><strong>⛔ DSQ</strong> — choose the reason from the list.</li>
+  <li><strong>A mistake in the time</strong> — tell the secretary, who will correct it.</li>
+  <li><strong>Internet is gone</strong> — do not close the page; when the connection is back, press “Try again”.</li>
+  <li><strong>You cannot see a final or a new heat</strong> — refresh the page.</li>
+</ul>
+
+
+<div style="clear:both"></div>
+</section>
+<section id="parents">
+<h2>Parents and spectators</h2>
+<p>The organizer shares a link to the results. Through it, with no sign-up, you can see the start list, the results with places and the schedule; the page updates by itself. To find your swimmer, use the browser search (Ctrl+F or “Find in page”).</p>
+</section>
+
+<section id="faq">
+<h2>If something goes wrong</h2>
+<table>
+  <tr><th>Situation</th><th>What to do</th></tr>
+  <tr><td>I cannot see the buttons described here</td><td>They depend on your role and on the meet status. In a finished meet editing is switched off; a coach does not see the organizer’s buttons.</td></tr>
+  <tr><td>After an update the site still looks the old way</td><td>Refresh the page: Ctrl+F5 on a computer; on a phone pull the page down.</td></tr>
+  <tr><td>A coach cannot see the meet</td><td>Check that the coach is invited on “My meets” and has confirmed the invitation.</td></tr>
+  <tr><td>A judge sees a message that there are no heats for the lane</td><td>The heats have not been generated yet, or the lane is switched off in the meet details.</td></tr>
+  <tr><td>The import rejected some rows</td><td>In the preview each row has a reason: wrong birth year, unknown event, time not recognised.</td></tr>
+  <tr><td>The final cannot be built</td><td>There is a tie for the last qualifying place — run a swim-off. Or the heat results are not entered yet.</td></tr>
+  <tr><td>I regenerated the heats by accident</td><td>Restore the data from an automatic copy in Settings or from a backup file.</td></tr>
+  <tr><td>“Merged with another user's changes”</td><td>This is normal: two people worked at the same time and the system merged their changes.</td></tr>
+</table>
+<p>Did not find an answer? Use the 💬 button in the app header (“Report a problem”) or the <a href="en.html#contact">contact form</a> on the home page.</p>
+</section>
+</main>
+</div>
+
+<footer>© 2026 AquaMeet Pro. All rights reserved. <a href="privacy.html">Privacy policy</a> (in Ukrainian)</footer>
+
+<script>
+(function(){
+  var q=document.getElementById('q'),secs=[].slice.call(document.querySelectorAll('main section')),none=document.getElementById('none');
+  q.addEventListener('input',function(){
+    var v=q.value.trim().toLowerCase(),n=0;
+    secs.forEach(function(s){var hit=!v||s.textContent.toLowerCase().indexOf(v)>=0;s.classList.toggle('hide',!hit);if(hit)n++;});
+    none.style.display=n?'none':'block';
+  });
+})();
+</script>
+</body>
+</html>

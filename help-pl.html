@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pomoc — AquaMeet Pro</title>
+<meta name="description" content="Instrukcja AquaMeet Pro dla organizatora, sekretarza, trenera i sędziego: od utworzenia zawodów po komunikat końcowy, finały, rekordy i dyplomy.">
+<link rel="canonical" href="https://aquameet-pro.github.io/AquameetPro/help-pl.html">
+<link rel="alternate" hreflang="uk" href="https://aquameet-pro.github.io/AquameetPro/help.html">
+<link rel="alternate" hreflang="pl" href="https://aquameet-pro.github.io/AquameetPro/help-pl.html">
+<link rel="alternate" hreflang="en" href="https://aquameet-pro.github.io/AquameetPro/help-en.html">
+<link rel="alternate" hreflang="uk" href="https://aquameet-pro.github.io/AquameetPro/help.html">
+<link rel="alternate" hreflang="pl" href="https://aquameet-pro.github.io/AquameetPro/help-pl.html">
+<link rel="alternate" hreflang="en" href="https://aquameet-pro.github.io/AquameetPro/help-en.html">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#04213a;--water:#0b7fc0;--tile:#a5e4f4;--foam:#f3fafd;--rope:#ffd23f;--ink:#0a2a43;--muted:#4d6b80;--line:#cfe6f1}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{font-family:'Onest',system-ui,sans-serif;color:var(--ink);background:var(--foam);line-height:1.6;font-size:16.5px}
+a{color:var(--water)}
+.top{background:var(--deep);color:#fff}
+.bar{max-width:1180px;margin:0 auto;padding:16px 20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-family:'Oswald','Arial Narrow',sans-serif;font-size:1.45rem;letter-spacing:.5px;text-decoration:none;color:#fff}
+.logo b{color:var(--tile);font-weight:600}
+.bar .sp{flex:1}
+.bar a.lnk{color:#d7eef9;font-size:.93rem}
+.bar input{font:400 .95rem 'Onest',sans-serif;padding:.5rem .7rem;border-radius:6px;border:0;width:230px;max-width:100%}
+.lay{max-width:1180px;margin:0 auto;padding:26px 20px 70px;display:grid;grid-template-columns:250px minmax(0,1fr);gap:34px}
+nav.toc{position:sticky;top:14px;align-self:start;max-height:calc(100vh - 28px);overflow:auto;font-size:.92rem;padding-right:6px}
+nav.toc b{display:block;margin:14px 0 4px;font-size:.74rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+nav.toc a{display:block;padding:3px 0;color:var(--ink);text-decoration:none}
+nav.toc a:hover{color:var(--water)}
+h1{font:600 2.1rem/1.15 'Oswald','Arial Narrow',sans-serif;margin-bottom:6px}
+h2{font:600 1.55rem/1.2 'Oswald','Arial Narrow',sans-serif;margin:44px 0 6px;padding-top:14px;border-top:3px solid var(--water)}
+h3{font-size:1.1rem;margin:26px 0 8px}
+p,li{margin-bottom:9px}
+ul,ol{padding-left:22px;margin-bottom:10px}
+.lead{color:var(--muted);margin-bottom:14px}
+.role{display:inline-block;font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:20px;background:#e1f1f9;color:#075985;margin-left:6px;vertical-align:middle;white-space:nowrap}
+.tip{background:#fff;border:1px solid var(--line);border-left:5px solid var(--rope);border-radius:8px;padding:12px 16px;margin:14px 0}
+.warn{background:#fff7f5;border:1px solid #f3c9c2;border-left:5px solid #e4483a;border-radius:8px;padding:12px 16px;margin:14px 0}
+kbd,.btn{display:inline-block;background:#fff;border:1px solid #b9d9e8;border-radius:5px;padding:0 6px;font:500 .9em 'Onest',sans-serif;white-space:nowrap}
+table{width:100%;border-collapse:collapse;margin:10px 0 14px;font-size:.94rem;background:#fff}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:#e6f3fa}
+figure{margin:14px 0 18px}figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;box-shadow:0 2px 12px rgba(4,33,58,.08)}figcaption{font-size:.85rem;color:var(--muted);margin-top:5px}
+section.hide{display:none}
+.none{display:none;color:var(--muted);padding:20px 0}
+footer{border-top:1px solid var(--line);padding:20px;color:var(--muted);font-size:.9rem;text-align:center}
+@media(max-width:860px){.lay{grid-template-columns:1fr}nav.toc{position:static;max-height:none;border:1px solid var(--line);border-radius:8px;padding:10px 14px;background:#fff}}
+@media print{figure{break-inside:avoid;max-width:150mm}.top,nav.toc,footer{display:none}.lay{display:block;padding:0}body{background:#fff;font-size:11pt}h2{break-after:avoid}section{break-inside:auto}a{color:inherit;text-decoration:none}}
+</style>
+</head>
+<body>
+<div class="top"><div class="bar">
+  <a class="logo" href="pl.html">Aqua<b>Meet</b> Pro</a>
+  <span style="opacity:.8">Pomoc</span>
+  <span class="sp"></span>
+  <input id="q" type="search" placeholder="Szukaj w pomocy…" aria-label="Szukaj w pomocy">
+  <a class="lnk" href="app.html?demo&lang=pl">Demo</a>
+  <a class="lnk" href="app.html?lang=pl">Zaloguj się</a>
+  <a class="lnk" href="#" onclick="window.print();return false">Drukuj / PDF</a>
+</div></div>
+
+<div class="lay">
+<nav class="toc" aria-label="Spis treści">
+  <b>Początek</b>
+  <a href="#start">Logowanie, role, demo</a>
+  <a href="#nav">Ekran i zakładki</a>
+  <b>Organizator i sekretarz</b>
+  <a href="#comp">1. Utwórz zawody</a>
+  <a href="#schedule">2. Program i kategorie wiekowe</a>
+  <a href="#entries">3. Zawodnicy i zgłoszenia</a>
+  <a href="#confirm">4. Potwierdzenia dla klubów</a>
+  <a href="#heats">5. Serie</a>
+  <a href="#judges">6. Sędziowie z telefonami</a>
+  <a href="#results">7. Wyniki</a>
+  <a href="#finals">8. Finały i baraże</a>
+  <a href="#relays">9. Sztafety</a>
+  <a href="#protocol">10. Komunikat końcowy i medaliści</a>
+  <a href="#records">11. Rekordy i punkty</a>
+  <a href="#diplomas">12. Dyplomy</a>
+  <a href="#lenex">13. Excel i Lenex</a>
+  <a href="#docs">14. Regulamin i wydruki</a>
+  <a href="#settings">15. Ustawienia i kopia zapasowa</a>
+  <b>Pozostałe role</b>
+  <a href="#trainer">Trener</a>
+  <a href="#judge">Sędzia na torze</a>
+  <a href="#parents">Rodzice i kibice</a>
+  <b>Wsparcie</b>
+  <a href="#faq">Gdy coś nie działa</a>
+</nav>
+
+<main>
+<h1>Pomoc AquaMeet Pro</h1>
+<p class="lead">Instrukcja krok po kroku: od utworzenia zawodów po komunikat końcowy i dyplomy. Zaktualizowano 27 listopada 2026 r.</p>
+<p class="none" id="none">Nic nie znaleziono. Spróbuj innego słowa.</p>
+
+<section id="start">
+<h2>Logowanie, role, demo</h2>
+<p>System działa w przeglądarce (Chrome, Edge, Safari) na komputerze, tablecie i telefonie. Niczego nie trzeba instalować.</p>
+<h3>Wypróbuj bez rejestracji</h3>
+<p>Na stronie głównej serwisu naciśnij <span class="btn">Wypróbuj bez rejestracji</span>. Otworzy się demo z fikcyjnymi danymi w roli organizatora: można generować serie, wpisywać wyniki, tworzyć finały, drukować dyplomy. Wszystko zapisuje się tylko w twojej przeglądarce. Linki dla sędziów, zaproszenia dla trenerów i linki publiczne w demo nie działają.</p>
+<h3>Rejestracja i logowanie</h3>
+<ol>
+  <li>Naciśnij <span class="btn">Zaloguj się</span> → zakładka „Rejestracja”. Podaj imię i nazwisko, e-mail, hasło, miasto, klub.</li>
+  <li>Nowy użytkownik otrzymuje rolę trenera. Rolę organizatora nadaje administrator — napisz przez formularz kontaktowy na stronie głównej serwisu.</li>
+  <li>Nie pamiętasz hasła — „Nie pamiętasz hasła?” na ekranie logowania, wiadomość przyjdzie na e-mail.</li>
+</ol>
+<h3>Role</h3>
+<table>
+  <tr><th>Rola</th><th>Co robi</th></tr>
+  <tr><td>Organizator</td><td>Tworzy zawody, prowadzi wszystko od zgłoszeń po komunikat końcowy, zaprasza trenerów, wyznacza sekretarza.</td></tr>
+  <tr><td>Sekretarz</td><td>Pracuje w zawodach swojego organizatora: zgłoszenia, serie, wyniki. Dwie osoby mogą pracować jednocześnie na różnych urządzeniach.</td></tr>
+  <tr><td>Trener</td><td>Prowadzi listę swoich zawodników, zgłasza ich na zawody, na które został zaproszony, widzi serie i wyniki.</td></tr>
+  <tr><td>Sędzia</td><td>Bez konta: skanuje kod QR swojego toru i mierzy czas telefonem.</td></tr>
+</table>
+<p>Po pierwszym logowaniu uruchamia się krótki przewodnik dla twojej roli. Można go powtórzyć przyciskiem 🎓 w nagłówku.</p>
+</section>
+
+<section id="nav">
+<h2>Ekran i zakładki</h2>
+<p>W nagłówku: wybór zawodów, <span class="btn">＋ Zawody</span>, <span class="btn">⬇ Kopia zapasowa</span>, <span class="btn">⬆ Przywróć</span>, 🎓 przewodnik, 📖 pomoc, 💬 zgłoś problem, 🔔 powiadomienia.</p>
+<table>
+  <tr><th>Zakładka</th><th>Do czego służy</th></tr>
+  <tr><td>🏠 Strona główna</td><td>Przegląd zawodów, status, opłaty startowe, aktualności.</td></tr>
+  <tr><td>📅 Program</td><td>Dni, konkurencje, kolejność, sztafety dnia, orientacyjne godziny.</td></tr>
+  <tr><td>👥 Uczestnicy</td><td>Zawodnicy i zgłoszenia, import, potwierdzenia dla klubów.</td></tr>
+  <tr><td>🏊 Serie</td><td>Rozstawienie do serii i na tory, finały, linki dla sędziów.</td></tr>
+  <tr><td>🏁 Wyniki</td><td>Wpisywanie czasów i statusów, przyjmowanie czasów od sędziów.</td></tr>
+  <tr><td>📋 Komunikat końcowy</td><td>Lista startowa i wyniki końcowe, Excel, Lenex, link publiczny.</td></tr>
+  <tr><td>🏆 Medaliści</td><td>Miejsca 1–3, klasyfikacja drużynowa, rekordy, dyplomy.</td></tr>
+  <tr><td>🤝 Sztafety</td><td>Drużyny, serie i wyniki sztafet.</td></tr>
+  <tr><td>🏊 Zawodnicy</td><td>Baza zawodników z historią startów.</td></tr>
+  <tr><td>📚 Archiwum i ranking</td><td>Poprzednie zawody, ranking klubów.</td></tr>
+  <tr><td>📜 Regulamin, 📇 Karty A6</td><td>Dokument regulaminu i karty startowe.</td></tr>
+  <tr><td>⚙️ Ustawienia</td><td>Kategorie wiekowe, kraj i język, szablony, kopie zapasowe.</td></tr>
+</table>
+<p>Na telefonie zakładki są na dole ekranu, pozostałe — pod przyciskiem „Więcej”.</p>
+<figure><a href="help-img/home-pl.png" target="_blank" rel="noopener"><img src="help-img/home-pl.png" alt="Strona główna: przegląd zawodów, status i zakładki" loading="lazy" width="1280" height="800"></a><figcaption>Strona główna: przegląd zawodów, status i zakładki</figcaption></figure>
+</section>
+
+<section id="comp">
+<h2>1. Utwórz zawody <span class="role">organizator</span></h2>
+<ol>
+  <li><span class="btn">＋ Zawody</span> w nagłówku.</li>
+  <li>Wpisz nazwę, daty, pływalnię (25 lub 50 m), miejsce, organizatora.</li>
+  <li>Zaznacz <strong>aktywne tory</strong>: odznaczony tor system będzie pomijać.</li>
+  <li>Wybierz <strong>formułę zawodów</strong>: serie na czas, eliminacje + finał A, eliminacje + finały A i B albo eliminacje + półfinały + finał. Formułę można później zmienić i ustawić osobno dla każdej konkurencji (rozdział 8).</li>
+  <li>W razie potrzeby rozwiń „Szczegóły do regulaminu zawodów”: sędziowie, dyrektor, opłaty, kontakty, tekst o dekoracji. Te pola trafią do regulaminu, komunikatu końcowego i na dyplomy.</li>
+</ol>
+<p>Dane można zmienić później — „✏ Dane zawodów” na Stronie głównej. Status zawodów (Planowanie → Aktywne → Zakończone) też zmienia się na Stronie głównej.</p>
+<div class="tip">Pole wyboru „Rejestracja zamknięta” blokuje trenerom dodawanie nowych zawodników — przydatne po terminie zgłoszeń.</div>
+</section>
+
+<section id="schedule">
+<h2>2. Program i kategorie wiekowe <span class="role">organizator</span></h2>
+<h3>Dni i konkurencje</h3>
+<ol>
+  <li>„📅 Program” → <span class="btn">＋ Dodaj dzień</span>: data, godzina rozpoczęcia, czas trwania otwarcia.</li>
+  <li>Zaznacz dystanse i style tego dnia i ustaw je w kolejności rozgrywania.</li>
+  <li>Jeśli tego dnia są sztafety — zaznacz „W tym dniu są sztafety” i wybierz ich rodzaje.</li>
+</ol>
+<p>Jedna konkurencja może być tylko w jednym dniu. Program pokazuje orientacyjną godzinę startu każdej konkurencji, wyliczoną z czasów zgłoszenia.</p>
+<h3>Kategorie wiekowe</h3>
+<p>„⚙️ Ustawienia” → „Kategorie wiekowe”: nazwa i roczniki od–do. <span class="btn">⚡ Generuj kategorie</span> tworzy kategorie według roczników w jednym kroku. Jeśli dziewczęta i chłopcy mają inny podział — utwórz osobne kategorie dla każdej płci. Dla wybranych konkurencji można ustawić własne kategorie („Kategorie według konkurencji”). Sztafety mają osobne kategorie.</p>
+</section>
+
+<section id="entries">
+<h2>3. Zawodnicy i zgłoszenia <span class="role">organizator</span> <span class="role">sekretarz</span> <span class="role">trener</span></h2>
+<p>Zgłoszenia można zebrać na cztery sposoby.</p>
+<h3>Ręcznie</h3>
+<p>„👥 Uczestnicy” → <span class="btn">＋ Zawodnik</span>: dane zawodnika, zaznaczone konkurencje, czas zgłoszenia w formacie <kbd>mm:ss.ss</kbd>, w razie potrzeby „Poza konkursem”. <span class="btn">⚡ Gość</span> — szybkie dodanie bez zgłoszeń.</p>
+<h3>Trenerzy zgłaszają sami</h3>
+<p>Zaproś trenerów w zakładce „🗂 Moje zawody”. Trener potwierdza udział i zgłasza swoich zawodników ze swojego konta — u ciebie pojawiają się automatycznie (rozdział „Trener”).</p>
+<h3>Plik Excel</h3>
+<ol>
+  <li><span class="btn">📥 Szablon Excel</span> — pobierz formularz i roześlij trenerom. Na razie szablon jest generowany po ukraińsku.</li>
+  <li><span class="btn">📊 Import z Excela</span> — wybierz wypełniony plik.</li>
+  <li>Sprawdź podgląd: ile zgłoszeń, ilu nowych zawodników, co odrzucono i dlaczego. Odrzucone wiersze można pobrać jako osobny plik i odesłać trenerowi.</li>
+  <li><span class="btn">✅ Importuj</span>. Pomyłka — „Anuluj” w komunikacie na dole ekranu.</li>
+</ol>
+<h3>Plik Lenex</h3>
+<p>Ten sam przycisk „Import z Excela” przyjmuje pliki <kbd>.lxf</kbd> i <kbd>.lef</kbd> ze Splash Meet Managera, Team Managera i innych programów (rozdział 13).</p>
+<div class="tip">Zgłoszonych już zawodników system nie dubluje: szuka po nazwisku, imieniu i roczniku, a osoby o tym samym imieniu i nazwisku rozróżnia po płci, klubie i mieście.</div>
+<figure><a href="help-img/athletes-pl.png" target="_blank" rel="noopener"><img src="help-img/athletes-pl.png" alt="Zakładka „Uczestnicy”: lista zgłoszeń, import, potwierdzenia" loading="lazy" width="1280" height="800"></a><figcaption>Zakładka „Uczestnicy”: lista zgłoszeń, import, potwierdzenia</figcaption></figure>
+</section>
+
+<section id="confirm">
+<h2>4. Potwierdzenia zgłoszeń dla klubów <span class="role">organizator</span> <span class="role">sekretarz</span></h2>
+<p>„👥 Uczestnicy” → <span class="btn">📄 Potwierdzenia</span>. Dla każdego klubu powstaje dokument: zawodnicy, konkurencje z czasami zgłoszenia, sztafety ze składami, opłaty startowe, wykreśleni ze startu, miejsce na podpisy.</p>
+<ul>
+  <li>🖨 — wydruk lub zapis do PDF dla jednego klubu albo wszystkich naraz.</li>
+  <li>✓ „Oznacz jako wysłane” — zapamiętuje zgłoszenie jako wysłane. Następny dokument pokaże, co od tego czasu <strong>dodano</strong> i co <strong>wykreślono</strong>.</li>
+</ul>
+<figure><a href="help-img/confirm-pl.png" target="_blank" rel="noopener"><img src="help-img/confirm-pl.png" alt="Potwierdzenia zgłoszeń: kluby, opłaty, zmiany" loading="lazy" width="1280" height="800"></a><figcaption>Potwierdzenia zgłoszeń: kluby, opłaty, zmiany</figcaption></figure>
+</section>
+
+<section id="heats">
+<h2>5. Serie <span class="role">organizator</span> <span class="role">sekretarz</span></h2>
+<ol>
+  <li>„🏊 Serie” → <span class="btn">⚡ Generuj serie</span>.</li>
+  <li>System idzie według programu: od najwolniejszych do najszybszych, najszybsi w ostatniej serii, a w serii — najszybszy na środkowym torze.</li>
+  <li>Jeśli dziewcząt albo chłopców jest w konkurencji mniej niż troje, płyną w serii mieszanej; miejsca i tak liczone są osobno.</li>
+</ol>
+<h3>Poprawki ręczne</h3>
+<ul>
+  <li><strong>Zamiana miejsc:</strong> ⇄ na jednym torze, potem ⇄ na drugim.</li>
+  <li><strong>Wykreślenie ze startu:</strong> „Wykreśl” — tor się zwalnia, w komunikacie końcowym będzie NW; zawodnika można przywrócić.</li>
+  <li><strong>Spóźnione zgłoszenie:</strong> po dodaniu zawodnika system zaproponuje wolny tor albo nową serię.</li>
+</ul>
+<div class="warn">Ponowne generowanie kasuje wszystkie serie, kody QR sędziów i utworzone finały. Po rozpoczęciu zawodów korzystaj z poprawek ręcznych.</div>
+<p><span class="btn">🖨 Druk serii</span> — lista startowa. „📇 Karty A6” — karty startowe, 4 na arkusz.</p>
+<figure><a href="help-img/heats-pl.png" target="_blank" rel="noopener"><img src="help-img/heats-pl.png" alt="Serie: tory, orientacyjna godzina startu, przyciski generowania, finałów i linków dla sędziów" loading="lazy" width="1280" height="800"></a><figcaption>Serie: tory, orientacyjna godzina startu, przyciski generowania, finałów i linków dla sędziów</figcaption></figure>
+</section>
+
+<section id="judges">
+<h2>6. Sędziowie z telefonami <span class="role">organizator</span></h2>
+<ol>
+  <li>„🏊 Serie” → <span class="btn">📱 Linki dla sędziów</span>. Pojawi się kod QR dla każdego toru i osobny dla startera.</li>
+  <li>Sędzia mierzący czas skanuje kod QR swojego toru raz — i widzi wszystkie swoje serie na cały dzień.</li>
+  <li>Przed serią naciśnij przy niej <span class="btn">📍 Zaznacz</span> — seria staje się aktywna na telefonach sędziów.</li>
+  <li>Starter (albo ty) daje <span class="btn">▶ START</span> — stopery wszystkich sędziów ruszają jednocześnie. Każdy sędzia zatrzymuje czas na swoim torze i wysyła go.</li>
+  <li>Czas trafia do zakładki „🏁 Wyniki”, do kolumny „Od sędziego”. Naciśnij ✓, aby go przyjąć.</li>
+</ol>
+<p>„Synchroniczny stoper startowy” i „Potwierdzenie gotowości” włącza się w danych zawodów. Sztafety mają osobne linki dla sędziów — w zakładce „🤝 Sztafety”.</p>
+<div class="tip">Po wygenerowaniu serii albo utworzeniu finału sędziowie muszą odświeżyć stronę w telefonie — wtedy zobaczą nowe serie.</div>
+<h3>Tablica wyników na halę</h3>
+<p>„🏊 Serie” → <span class="btn">📺 Tablica wyników</span>: link i kod QR. Otwórz go na telewizorze, projektorze albo laptopie podłączonym do dużego ekranu i naciśnij „Pełny ekran” (lub F11). Logowanie nie jest potrzebne.</p>
+<ul>
+  <li><strong>Teraz w wodzie:</strong> konkurencja, numer serii, tory z nazwiskami i klubami. Po sygnale startera biegnie stoper; gdy wyniki zostaną przyjęte — pojawiają się czas, miejsce w serii i oznaczenie rekordu.</li>
+  <li><strong>Przygotowują się:</strong> skład następnej serii.</li>
+  <li><strong>Wyniki:</strong> ostatnie zakończone serie.</li>
+</ul>
+<p>Tablica przełącza się sama, gdy ustawiasz serię jako aktywną. Serię sztafet wyświetla przycisk <span class="btn">📺 Na tablicę</span> obok niej w wynikach sztafet.</p>
+</section>
+
+<section id="results">
+<h2>7. Wyniki <span class="role">organizator</span> <span class="role">sekretarz</span></h2>
+<div class="warn">Wyniki można wpisywać, gdy zawody mają status <strong>„Aktywne”</strong>. W statusie „Planowanie” wpisywanie jest zablokowane — zmień status na Stronie głównej albo przyciskiem „Rozpocznij zawody”.</div>
+<ul>
+  <li><strong>Czas</strong> wpisuje się w polu obok zawodnika: <kbd>1:02.35</kbd>, można też <kbd>01:02:35</kbd> albo <kbd>28.5</kbd>. Enter przechodzi do następnego.</li>
+  <li><strong>NW</strong> — nie wystartował. <strong>DNF</strong> — nie ukończył.</li>
+  <li><strong>DYSKW.</strong> — dyskwalifikacja. Otworzy się lista standardowych przyczyn: ogólne, dla stylu tej serii, dla sztafet. Jest też „Inne” i „Bez podania przyczyny”. Przyczyna trafia do komunikatu końcowego.</li>
+  <li><strong>Rekord życiowy</strong> (⭐ RŻ) jest wyznaczany automatycznie. Klasy sportowe są pokazywane tylko dla Ukrainy (kraj ustawia się w Ustawieniach).</li>
+</ul>
+<p>Organizator i sekretarz mogą wpisywać wyniki jednocześnie na różnych urządzeniach: każdy wynik zapisuje się osobno i nie nadpisują się nawzajem.</p>
+<figure><a href="help-img/results-pl.png" target="_blank" rel="noopener"><img src="help-img/results-pl.png" alt="Wyniki: czas, przyciski NW, DYSKW., DNF, rekord życiowy, kolumna „Od sędziego”" loading="lazy" width="1280" height="800"></a><figcaption>Wyniki: czas, przyciski NW, DYSKW., DNF, rekord życiowy, kolumna „Od sędziego”</figcaption></figure>
+</section>
+
+<section id="finals">
+<h2>8. Finały, półfinały, baraże <span class="role">organizator</span> <span class="role">sekretarz</span></h2>
+<p>„🏊 Serie” → <span class="btn">🏁 Finały</span>. W oknie ustawia się:</p>
+<ul>
+  <li>format zawodów i format dla wybranej konkurencji (na przykład 50–100 m z finałem, 400 m seriami na czas);</li>
+  <li>finał jeden na płeć (open) albo osobny dla każdej kategorii wiekowej;</li>
+  <li>ilu zawodników w finale, ilu rezerwowych, dzień finałów;</li>
+  <li>rozstawienie okrężne: najszybsi są rozdzielani na trzy ostatnie serie eliminacji (dla 400 m i dłuższych — na dwie).</li>
+</ul>
+<h3>Kolejność</h3>
+<ol>
+  <li>Przeprowadź eliminacje i wpisz wyniki.</li>
+  <li>W oknie „Finały” naciśnij przy konkurencji <span class="btn">🏁 Finał</span> (albo „🏁 Półfinały”). Najlepsi trafiają do finału na tory od środka; komunikat pokaże rezerwowych.</li>
+  <li>Finał pojawia się w „Seriach” i „Wynikach” jak zwykła seria z oznaczeniem rundy. Finał B płynie przed finałem A.</li>
+  <li>Z półfinałami: z eliminacji awansuje dwa razy więcej zawodników do dwóch półfinałów, potem „🏁 Finał” tworzy się według czasów z półfinałów.</li>
+</ol>
+<h3>Równy czas na granicy awansu</h3>
+<p>System nie utworzy finału i zaproponuje <span class="btn">🔁 Baraż</span>. To osobna seria; po wpisaniu jej wyniku utwórz finał ponownie.</p>
+<h3>Miejsca końcowe</h3>
+<p>Najpierw finał A, potem B, potem półfinaliści według czasu z półfinału, potem pozostali według eliminacji. Kto w finale otrzymał NW, DYSKW. albo DNF — nie ma miejsca. Zawodnicy „Poza konkursem” nie awansują do finału.</p>
+<figure><a href="help-img/finals-pl.png" target="_blank" rel="noopener"><img src="help-img/finals-pl.png" alt="Okno „Format i finały”: ustawienia i przycisk „Finał” przy każdej konkurencji" loading="lazy" width="1280" height="800"></a><figcaption>Okno „Format i finały”: ustawienia i przycisk „Finał” przy każdej konkurencji</figcaption></figure>
+</section>
+
+<section id="relays">
+<h2>9. Sztafety <span class="role">organizator</span> <span class="role">sekretarz</span> <span class="role">trener</span></h2>
+<ol>
+  <li>„🤝 Sztafety” → <span class="btn">＋ Drużyna</span>: rodzaj (4×50, 4×100, 4×200; dowolny, zmienny, MIX), płeć, klub, skład czterech zawodników, czas zgłoszenia.</li>
+  <li>Kategorię wiekową drużyny wyznacza najstarszy zawodnik.</li>
+  <li>Wygeneruj serie sztafet i rozdaj sędziom osobne linki.</li>
+  <li>Wynik drużyny i czasy poszczególnych zmian wpisuje się w tej samej zakładce.</li>
+</ol>
+<p>Trener może zgłosić swoją drużynę — organizator przyjmuje zgłoszenie albo odrzuca je z podaniem powodu.</p>
+</section>
+
+<section id="protocol">
+<h2>10. Komunikat końcowy i medaliści</h2>
+<h3>Komunikat końcowy</h3>
+<p>„📋 Komunikat końcowy” ma dwa tryby: <strong>Tymczasowe</strong> (lista startowa, przed wynikami) i <strong>Oficjalne</strong>. W komunikacie: miejsce, wynik, punkty, oznaczenie rekordu, a dla konkurencji z finałem — czas z finału i czas z eliminacji.</p>
+<ul>
+  <li><span class="btn">🔗 Udostępnij</span> — link publiczny dla rodziców i trenerów. Wyniki odświeżają się same.</li>
+  <li><span class="btn">📊 Excel</span>, <span class="btn">🌐 Lenex</span> — eksport (rozdział 13).</li>
+  <li><span class="btn">🖨 Drukuj</span> — z miejscem na podpisy; można włączyć „konkurencja od nowej str.”.</li>
+</ul>
+<figure><a href="help-img/protocol-pl.png" target="_blank" rel="noopener"><img src="help-img/protocol-pl.png" alt="Wyniki oficjalne: miejsca, wyniki, punkty" loading="lazy" width="1280" height="800"></a><figcaption>Wyniki oficjalne: miejsca, wyniki, punkty</figcaption></figure>
+<h3>Medaliści i klasyfikacja drużynowa</h3>
+<p>„🏆 Medaliści” pokazuje miejsca 1–3 w każdej konkurencji. Niżej — <strong>klasyfikacja drużynowa</strong>: wybierz system punktacji (7-5-4-3-2-1, 9-7-6-5-4-3-2-1, 10-8-6-5-4-3-2-1 albo własny), sztafety mogą liczyć się podwójnie. Zawodnicy z równymi czasami dzielą miejsce.</p>
+</section>
+
+<section id="records">
+<h2>11. Rekordy i punkty World Aquatics</h2>
+<h3>Rekordy</h3>
+<ol>
+  <li><span class="btn">🏆 Rekordy</span> (w „Medalistach” albo „Komunikacie końcowym”) → „＋ Nowa tabela”: nazwa („Rekordy pływalni”, „Rekordy szkoły”…), pływalnia 25 lub 50 m, w razie potrzeby osobno według wieku.</li>
+  <li>Zaznacz pole „Sprawdzaj wyniki zawodów … według tej tabeli”.</li>
+  <li>Pobity rekord jest oznaczany czerwonym <strong>NR</strong> w komunikacie końcowym, wśród medalistów i na stronie publicznej.</li>
+  <li>„Zapisz nowe rekordy” wpisuje je do tabeli; poprzedni rekordzista zostaje w historii. Pustą tabelę można wypełnić wynikami zawodów.</li>
+</ol>
+<p>Rekord nie nadpisuje się automatycznie — żeby pomyłka w czasie nie stała się rekordem.</p>
+<figure><a href="help-img/records-pl.png" target="_blank" rel="noopener"><img src="help-img/records-pl.png" alt="Rekordy: pobite rekordy zawodów i tabela" loading="lazy" width="1280" height="800"></a><figcaption>Rekordy: pobite rekordy zawodów i tabela</figcaption></figure>
+<h3>Punkty</h3>
+<p>Kolumna „Punkty” jest liczona według oficjalnych czasów bazowych World Aquatics (1000 punktów = rekord świata). Wyłącza się ją polem wyboru „pkt WA” w komunikacie końcowym. W „Medalistach” jest lista najlepszych według punktów — do wyróżnienia „najlepszy zawodnik zawodów”. Dla dystansu 25 m punktów nie ma.</p>
+</section>
+
+<section id="diplomas">
+<h2>12. Dyplomy</h2>
+<p>„🏆 Medaliści” → <span class="btn">🎖 Dyplomy</span>.</p>
+<ul>
+  <li><strong>Dla kogo:</strong> medalistom, wszystkim zawodnikom (dyplom uczestnictwa z wynikami zawodnika) albo wszystkim.</li>
+  <li><strong>Miejsca:</strong> tylko I, I–III, I–VI, I–VIII; można wybrać jedną konkurencję.</li>
+  <li><strong>Sztafeta:</strong> dyplom każdemu członkowi drużyny albo jeden na drużynę.</li>
+  <li><strong>Wygląd:</strong> trzy szablony, arkusz poziomy lub pionowy, własny tytuł, logo szkoły.</li>
+</ul>
+<p>Podpisy są pobierane z pól „Naczelnik zawodów” i „Dyrektor” w danych zawodów. <span class="btn">🖨 Drukuj / PDF</span> otwiera okno drukowania — tam można zapisać PDF.</p>
+<figure><a href="help-img/diplomas-pl.png" target="_blank" rel="noopener"><img src="help-img/diplomas-pl.png" alt="Dyplomy: wybór, szablon i podgląd" loading="lazy" width="1280" height="800"></a><figcaption>Dyplomy: wybór, szablon i podgląd</figcaption></figure>
+<div class="tip">Przed drukiem całego nakładu wydrukuj jeden dyplom na zwykłym papierze. Czcionki są pobierane z internetu.</div>
+</section>
+
+<section id="lenex">
+<h2>13. Excel i Lenex</h2>
+<p><strong>Lenex</strong> — format wymiany danych między programami pływackimi (Splash Meet Manager, Swimrankings, związki pływackie).</p>
+<ul>
+  <li><strong>Eksport:</strong> „📋 Komunikat końcowy” → <span class="btn">🌐 Lenex</span>. W pliku: program, serie z torami, zgłoszenia, wyniki, międzyczasy, sztafety, miejsca, rundy (eliminacje, półfinały, finały, baraże).</li>
+  <li><strong>Import:</strong> „👥 Uczestnicy” → „📊 Import z Excela” → plik <kbd>.lxf</kbd> lub <kbd>.lef</kbd>. Wczytywani są zawodnicy, zgłoszenia, sztafety, a także wyniki eliminacji, jeśli są w pliku. Istniejącym zgłoszeniom tylko dopisywany jest wynik.</li>
+  <li><strong>Excel:</strong> „📊 Excel” w komunikacie końcowym — wyniki z miejscami, punktami i rankingiem klubów. Na razie plik Excel jest generowany po ukraińsku.</li>
+</ul>
+</section>
+
+<section id="docs">
+<h2>14. Regulamin i wydruki</h2>
+<ul>
+  <li>„📜 Regulamin” — dokument Word z danych zawodów: program, komisja sędziowska, opłaty, dekoracja, bezpieczeństwo. Na razie dokument jest generowany po ukraińsku.</li>
+  <li>„📇 Karty A6” — karty startowe albo karty z wynikami.</li>
+  <li>Każda zakładka ma własny przycisk drukowania: program, serie, wyniki, komunikat końcowy, medaliści, ranking klubów.</li>
+</ul>
+</section>
+
+<section id="settings">
+<h2>15. Ustawienia i kopie zapasowe</h2>
+<ul>
+  <li><strong>Kraj i język.</strong> Kraj decyduje o klasach sportowych: wbudowane normy dotyczą tylko Ukrainy, więc poza Ukrainą kolumny z klasą sportową nie ma. Język interfejsu wybiera się tutaj, a język drukowanych dokumentów — osobno w danych zawodów.</li>
+  <li><strong>Szablony zawodów</strong> — zapisz kategorie wiekowe, program i sędziów na kolejne zawody.</li>
+  <li><strong>Kopia zapasowa.</strong> <span class="btn">⬇ Kopia zapasowa</span> w nagłówku zapisuje plik ze wszystkimi danymi; <span class="btn">⬆ Przywróć</span> wczytuje go z powrotem. Automatyczne kopie z ostatnich 3 dni są w Ustawieniach.</li>
+</ul>
+<div class="tip">Zrób kopię zapasową przed dniem zawodów i po nim. Gdy zniknie internet, system działa dalej i synchronizuje dane, kiedy połączenie wróci.</div>
+</section>
+
+<section id="trainer">
+<h2>Trener</h2>
+<ol>
+  <li><strong>Zarejestruj się</strong> i podaj swój klub oraz miasto.</li>
+  <li><strong>Zawodnicy.</strong> Prowadź swoją listę: jest zapisana na twoim koncie i służy do wszystkich zawodów.</li>
+  <li><strong>Zaproszenia.</strong> Gdy organizator zaprosi cię na zawody, przyjdzie powiadomienie 🔔. W zakładce „📬 Zaproszenia” naciśnij „Potwierdź”.</li>
+  <li><strong>Zgłoszenia.</strong> W zakładce „👥 Uczestnicy” zgłoś zawodników do konkurencji i podaj czasy zgłoszenia. Po zamknięciu rejestracji zmiany wprowadza organizator.</li>
+  <li><strong>Sztafety.</strong> W zakładce „🤝 Sztafety” zgłoś drużynę — organizator przyjmie zgłoszenie albo odrzuci je z wyjaśnieniem.</li>
+  <li><strong>W dniu zawodów</strong> widzisz serie, tory swoich zawodników, wyniki, komunikat końcowy i medalistów. W „Seriach” jest wyszukiwanie po nazwisku.</li>
+</ol>
+<p>Trener nie może wpisywać wyników ani zmieniać serii.</p>
+</section>
+
+<section id="judge">
+<h2>Sędzia na torze</h2>
+<p><a href="judge-pl.html" target="_blank" rel="noopener"><strong>🖨 Instrukcja dla sędziego na jednej kartce</strong></a> — wydrukuj i połóż przy każdym torze.</p>
+<figure style="max-width:300px;float:right;margin:0 0 12px 22px"><a href="help-img/judge-pl.png" target="_blank" rel="noopener"><img src="help-img/judge-pl.png" alt="Ekran sędziego w telefonie" loading="lazy" width="500" height="760"></a><figcaption>Ekran sędziego: tor, lista serii, stoper, wysyłanie</figcaption></figure>
+<ol>
+  <li>Zeskanuj aparatem telefonu kod QR swojego toru (pokazuje go organizator). Konto nie jest potrzebne.</li>
+  <li>Na ekranie — numer toru, zawodnik i konkurencja. Sprawdź, czy to twój tor.</li>
+  <li>Gdy seria jest aktywna, w razie potrzeby naciśnij „✅ Potwierdź gotowość”.</li>
+  <li>Stoper rusza sam na sygnał startera (albo naciśnij start samodzielnie). Gdy zawodnik dotknie ściany — zatrzymaj czas.</li>
+  <li>Sprawdź czas i naciśnij <span class="btn">✓ Wyślij wynik</span>. Ekran sam przejdzie do twojej następnej serii.</li>
+</ol>
+<ul>
+  <li><strong>🚫 NW</strong> — zawodnik nie stawił się na starcie. <strong>🏁 DNF</strong> — nie ukończył dystansu.</li>
+  <li><strong>⛔ DYSKW.</strong> — wybierz przyczynę z listy.</li>
+  <li><strong>Pomyłka w czasie</strong> — powiedz sekretarzowi, on ją poprawi.</li>
+  <li><strong>Brak internetu</strong> — nie zamykaj strony; gdy połączenie wróci, naciśnij „Spróbuj ponownie”.</li>
+  <li><strong>Nie widzisz finału albo nowej serii</strong> — odśwież stronę.</li>
+</ul>
+
+
+<div style="clear:both"></div>
+</section>
+<section id="parents">
+<h2>Rodzice i kibice</h2>
+<p>Organizator udostępnia link do wyników. Pod nim bez rejestracji widać listę startową, wyniki z miejscami i program; strona odświeża się sama. Aby znaleźć swojego zawodnika, użyj wyszukiwania w przeglądarce (Ctrl+F albo „Znajdź na stronie”).</p>
+</section>
+
+<section id="faq">
+<h2>Gdy coś nie działa</h2>
+<table>
+  <tr><th>Sytuacja</th><th>Co zrobić</th></tr>
+  <tr><td>Nie widzę przycisków, które są tu opisane</td><td>Zależą od roli i statusu zawodów. W zakończonych zawodach edycja jest wyłączona; trener nie widzi przycisków organizatora.</td></tr>
+  <tr><td>Po aktualizacji strona wygląda po staremu</td><td>Odśwież stronę: Ctrl+F5 na komputerze, w telefonie — przeciągnij stronę w dół.</td></tr>
+  <tr><td>Trener nie widzi zawodów</td><td>Sprawdź, czy został zaproszony w „Moich zawodach” i czy potwierdził zaproszenie.</td></tr>
+  <tr><td>Sędzia widzi „Brak serii dla toru”</td><td>Serie nie zostały jeszcze wygenerowane albo tor jest wyłączony w danych zawodów.</td></tr>
+  <tr><td>Import odrzucił wiersze</td><td>W podglądzie przy każdym wierszu jest przyczyna: zły rocznik, nieznana konkurencja, nierozpoznany czas.</td></tr>
+  <tr><td>Finał się nie tworzy</td><td>Jest równy czas na granicy awansu — przeprowadź baraż. Albo nie ma jeszcze wyników eliminacji.</td></tr>
+  <tr><td>Przypadkowo wygenerowałem serie ponownie</td><td>Przywróć dane z automatycznej kopii w Ustawieniach albo z pliku kopii zapasowej.</td></tr>
+  <tr><td>„Połączono ze zmianami innego użytkownika”</td><td>To normalne: dwie osoby pracowały jednocześnie i system połączył zmiany.</td></tr>
+</table>
+<p>Nie ma tu odpowiedzi — przycisk 💬 w nagłówku aplikacji („Zgłoś problem”) albo <a href="pl.html#contact">formularz kontaktowy</a> na stronie głównej serwisu.</p>
+</section>
+</main>
+</div>
+
+<footer>© 2026 AquaMeet Pro. Wszelkie prawa zastrzeżone. <a href="privacy.html">Polityka prywatności</a> (po ukraińsku)</footer>
+
+<script>
+(function(){
+  var q=document.getElementById('q'),secs=[].slice.call(document.querySelectorAll('main section')),none=document.getElementById('none');
+  q.addEventListener('input',function(){
+    var v=q.value.trim().toLowerCase(),n=0;
+    secs.forEach(function(s){var hit=!v||s.textContent.toLowerCase().indexOf(v)>=0;s.classList.toggle('hide',!hit);if(hit)n++;});
+    none.style.display=n?'none':'block';
+  });
+})();
+</script>
+</body>
+</html>
